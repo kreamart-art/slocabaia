@@ -14,6 +14,8 @@ COPY server ./server
 COPY admin ./admin
 COPY img ./img
 COPY index.html ./
+# the page as Canvas publishes it (canvas/Slocabaia.canvas); until it has an index.html the one above stays the page
+COPY site ./site
 RUN mkdir -p /data
 VOLUME ["/data"]
 EXPOSE 3000

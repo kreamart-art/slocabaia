@@ -1,0 +1,2955 @@
+{
+  "schema": "canvas.site",
+  "version": 1,
+  "id": "s_yz0pwvxf1m",
+  "kind": "website",
+  "name": "Slocabaia",
+  "created": "2026-11-30T16:02:41.668Z",
+  "pages": [
+    {
+      "id": "p_71hjv770ux",
+      "name": "Home",
+      "slug": "",
+      "kind": "page",
+      "root": {
+        "id": "n_ekowenby7n",
+        "type": "page",
+        "children": [
+          {
+            "id": "n_top",
+            "type": "section",
+            "name": "Hero",
+            "children": [
+              {
+                "id": "n_egqqanvrbc",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "The House of Slocabaia"
+                    }
+                  ],
+                  "level": 1
+                },
+                "classes": "sr-only"
+              },
+              {
+                "id": "n_a8oaaa033v",
+                "type": "code",
+                "name": "Hero: de film of foto die je in het dashboard kiest",
+                "content": {
+                  "label": "Hero: de film of foto die je in het dashboard kiest",
+                  "code": "<div class=\"hero__bed\" aria-hidden=\"true\">\n      <!-- hero:start -->\n      <img src=\"assets/hero-poster.jpg\" alt=\"\" fetchpriority=\"high\" decoding=\"async\">\n      <video id=\"herovid\" autoplay muted loop playsinline preload=\"auto\" poster=\"assets/hero-poster.jpg\" data-still=\"5.07\">\n        <source src=\"assets/hero-720.mp4\" type=\"video/mp4\" media=\"(max-width: 900px)\">\n        <source src=\"assets/hero-1080.mp4\" type=\"video/mp4\">\n      </video>\n      <!-- hero:end -->\n    </div>",
+                  "preview": true
+                }
+              },
+              {
+                "id": "n_jmb55od3ys",
+                "type": "code",
+                "name": "Pauzeknop van de film",
+                "content": {
+                  "label": "Pauzeknop van de film",
+                  "code": "<button class=\"hero__pause\" id=\"heropause\" type=\"button\" aria-label=\"Pause the film\" hidden>\n      <svg class=\"i-pause\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5.5 3.5v9M10.5 3.5v9\"/></svg>\n      <svg class=\"i-play\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 2.8v10.4L13.2 8z\"/></svg>\n    </button>",
+                  "preview": true
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "hero"
+          },
+          {
+            "id": "n_about",
+            "type": "section",
+            "name": "Who we are",
+            "children": [
+              {
+                "id": "n_aabe16vpuk",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_ohxyb3b1dr",
+                    "type": "heading",
+                    "content": {
+                      "text": [
+                        {
+                          "text": "Who we are"
+                        }
+                      ],
+                      "level": 2
+                    },
+                    "classes": "sr-only"
+                  },
+                  {
+                    "id": "n_t0vvigb2hc",
+                    "type": "paragraph",
+                    "content": {
+                      "text": [
+                        {
+                          "text": "We are "
+                        },
+                        {
+                          "text": "@thehouseofslocabaia",
+                          "bold": true
+                        },
+                        {
+                          "text": ", a multidisciplinary creative platform that started as a fashion label and is now a house of creativity, culture and community."
+                        }
+                      ]
+                    },
+                    "classes": "r-text d-60"
+                  },
+                  {
+                    "id": "n_q18l8q2ygj",
+                    "type": "paragraph",
+                    "content": {
+                      "text": [
+                        {
+                          "text": "We create spaces where creativity and business come together through fashion, art, music and community driven projects."
+                        }
+                      ]
+                    },
+                    "classes": "r-text d-140"
+                  },
+                  {
+                    "id": "n_9pcwvgxsir",
+                    "type": "paragraph",
+                    "content": {
+                      "text": [
+                        {
+                          "text": "We believe creativity should be more than a form of expression. It should also be a pathway to opportunity, growth and a successful life."
+                        }
+                      ]
+                    },
+                    "classes": "r-text d-220"
+                  },
+                  {
+                    "id": "n_ki7pezy4p5",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_hmmlbp1w1z",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "5.86638",
+                              "bold": true
+                            },
+                            {
+                              "text": ", "
+                            },
+                            {
+                              "text": "-55.16682",
+                              "bold": true
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "n_mjihlpz7cn",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Est. "
+                            },
+                            {
+                              "text": "2017",
+                              "bold": true
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "div"
+                    },
+                    "classes": "stamp r-text d-320"
+                  }
+                ],
+                "content": {
+                  "tag": "div"
+                },
+                "classes": "wrap manifesto__inner"
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "manifesto"
+          },
+          {
+            "id": "n_member",
+            "type": "section",
+            "name": "Become a member",
+            "children": [
+              {
+                "id": "n_s2571jlqhl",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_ualzqctxml",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_6a5jne270z",
+                        "type": "heading",
+                        "content": {
+                          "text": [
+                            {
+                              "text": "Become\na member"
+                            }
+                          ],
+                          "level": 2
+                        },
+                        "classes": "r-up"
+                      },
+                      {
+                        "id": "n_ysp9riujia",
+                        "type": "paragraph",
+                        "content": {
+                          "text": [
+                            {
+                              "text": "Get the latest drops, events, collaborations and creative opportunities delivered straight to your inbox. Tell us who you are, so we know who we are talking to."
+                            }
+                          ]
+                        },
+                        "classes": "r-text d-120"
+                      }
+                    ],
+                    "content": {
+                      "tag": "div"
+                    },
+                    "classes": "member__text"
+                  },
+                  {
+                    "id": "n_39r4n4yu5y",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_goqtwi3qyh",
+                        "type": "code",
+                        "name": "Aanmeldformulier voor leden (naar /api/subscribe)",
+                        "content": {
+                          "label": "Aanmeldformulier voor leden (naar /api/subscribe)",
+                          "code": "<form class=\"signup\" id=\"signup\" novalidate data-r=\"text\" style=\"--d:200ms\">\n          <div class=\"signup__row\">\n            <!-- left empty by people, filled in by bots -->\n            <div class=\"hp\" aria-hidden=\"true\"><label>Company <input id=\"company\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n            <div class=\"signup__grid\">\n              <label class=\"mfield\"><span>Name <i>required</i></span>\n                <input id=\"mname\" name=\"name\" autocomplete=\"name\" maxlength=\"120\" placeholder=\"Your full name\" required></label>\n              <label class=\"mfield\"><span>Email <i>required</i></span>\n                <input id=\"email\" name=\"email\" type=\"email\" inputmode=\"email\" autocomplete=\"email\"\n                       maxlength=\"254\" placeholder=\"you@email.com\" required></label>\n              <label class=\"mfield\"><span>Phone</span>\n                <input id=\"mphone\" name=\"phone\" type=\"tel\" inputmode=\"tel\" autocomplete=\"tel\" maxlength=\"40\" placeholder=\"+31 6 ...\"></label>\n              <label class=\"mfield\"><span>City</span>\n                <input id=\"mcity\" name=\"city\" autocomplete=\"address-level2\" maxlength=\"80\" placeholder=\"Amsterdam\"></label>\n              <label class=\"mfield\"><span>Country</span>\n                <input id=\"mcountry\" name=\"country\" autocomplete=\"country-name\" maxlength=\"60\" placeholder=\"Netherlands\"></label>\n              <label class=\"mfield\"><span>Birthday</span>\n                <input id=\"mbirthday\" name=\"birthday\" type=\"date\" autocomplete=\"bday\" placeholder=\"YYYY-MM-DD\"></label>\n            </div>\n            <button class=\"pill\" type=\"submit\">\n              Sign up\n              <span class=\"pill__dot\" aria-hidden=\"true\">\n                <svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg>\n              </span>\n            </button>\n          </div>\n          <p class=\"signup__note\">\n            Only your name and email are required. No spam, leave whenever you want. Read the\n            <button type=\"button\" class=\"as-link\" data-sheet=\"privacy\">privacy policy</button>.\n          </p>\n          <p class=\"signup__ok\" role=\"status\"></p>\n        </form>",
+                          "preview": true
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "div"
+                    },
+                    "classes": "member__act"
+                  }
+                ],
+                "content": {
+                  "tag": "div"
+                },
+                "classes": "wrap member__inner"
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "member"
+          },
+          {
+            "id": "n_gallery-slot",
+            "type": "section",
+            "name": "Foto's: komen uit het dashboard (Website)",
+            "children": [
+              {
+                "id": "n_6eolicaedg",
+                "type": "code",
+                "name": "Foto's: komen uit het dashboard (Website)",
+                "content": {
+                  "label": "Foto's: komen uit het dashboard (Website)",
+                  "code": "<!-- gallery:start -->\n<!-- gallery:end -->"
+                }
+              }
+            ],
+            "content": {
+              "tag": "div"
+            },
+            "classes": "slot"
+          },
+          {
+            "id": "n_shop-slot",
+            "type": "section",
+            "name": "Winkel: komt uit het dashboard (Shop)",
+            "children": [
+              {
+                "id": "n_rblh4fpcdq",
+                "type": "code",
+                "name": "Winkel: komt uit het dashboard (Shop)",
+                "content": {
+                  "label": "Winkel: komt uit het dashboard (Shop)",
+                  "code": "<!-- shop:start -->\n<!-- shop:end -->"
+                }
+              }
+            ],
+            "content": {
+              "tag": "div"
+            },
+            "classes": "slot"
+          },
+          {
+            "id": "n_events-slot",
+            "type": "section",
+            "name": "Events: komen uit het dashboard (Events)",
+            "children": [
+              {
+                "id": "n_baf00ezmc0",
+                "type": "code",
+                "name": "Events: komen uit het dashboard (Events)",
+                "content": {
+                  "label": "Events: komen uit het dashboard (Events)",
+                  "code": "<!-- events:start -->\n<!-- events:end -->"
+                }
+              }
+            ],
+            "content": {
+              "tag": "div"
+            },
+            "classes": "slot"
+          },
+          {
+            "id": "n_contact",
+            "type": "section",
+            "name": "Get in touch",
+            "children": [
+              {
+                "id": "n_b1ons6aygs",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_p83eavv8m5",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_icaaikwb4m",
+                        "type": "heading",
+                        "content": {
+                          "text": [
+                            {
+                              "text": "Get in touch"
+                            }
+                          ],
+                          "level": 2
+                        },
+                        "classes": "r-up"
+                      },
+                      {
+                        "id": "n_hzbo536o3b",
+                        "type": "paragraph",
+                        "content": {
+                          "text": [
+                            {
+                              "text": "Collaborations, bookings, press or a question. Send us a message and we answer by email."
+                            }
+                          ]
+                        },
+                        "classes": "contact__lead r-text d-80"
+                      }
+                    ],
+                    "content": {
+                      "tag": "div"
+                    }
+                  },
+                  {
+                    "id": "n_7shjgk3gk6",
+                    "type": "code",
+                    "name": "Contactformulier (berichten komen in het dashboard)",
+                    "content": {
+                      "label": "Contactformulier (berichten komen in het dashboard)",
+                      "code": "<form class=\"contact__form\" id=\"contactform\" novalidate data-r=\"text\" style=\"--d:160ms\">\n        <!-- left empty by people, filled in by bots -->\n        <div class=\"hp\" aria-hidden=\"true\"><label>Website <input name=\"website\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n        <div class=\"contact__row\">\n          <label class=\"cfield\"><span>Name</span><input name=\"name\" autocomplete=\"name\" maxlength=\"120\" required></label>\n          <label class=\"cfield\"><span>Email</span><input name=\"email\" type=\"email\" inputmode=\"email\" autocomplete=\"email\" maxlength=\"254\" required></label>\n        </div>\n        <label class=\"cfield\"><span>Message</span><textarea name=\"message\" rows=\"5\" maxlength=\"5000\" required></textarea></label>\n        <div class=\"contact__foot\">\n          <button class=\"pill\" type=\"submit\">\n            Send message\n            <span class=\"pill__dot\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg></span>\n          </button>\n          <p class=\"contact__note\">We only use your details to answer you. Read the\n            <button type=\"button\" class=\"as-link\" data-sheet=\"privacy\">privacy policy</button>.</p>\n        </div>\n        <p class=\"contact__ok\" role=\"status\"></p>\n      </form>",
+                      "preview": true
+                    }
+                  }
+                ],
+                "content": {
+                  "tag": "div"
+                },
+                "classes": "wrap contact__inner"
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "contact"
+          },
+          {
+            "id": "n_social",
+            "type": "section",
+            "name": "Socials",
+            "children": [
+              {
+                "id": "n_dk7yq97lt9",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_08kmt09aog",
+                    "type": "paragraph",
+                    "content": {
+                      "tag": "span",
+                      "text": [
+                        {
+                          "text": "Instagram"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "n_4b8ekafiqn",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_lpaksdr35e",
+                        "type": "code",
+                        "name": "Pijl",
+                        "content": {
+                          "label": "Pijl",
+                          "code": "<svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg>",
+                          "preview": true
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "span"
+                    },
+                    "classes": "pill__dot"
+                  }
+                ],
+                "content": {},
+                "link": {
+                  "kind": "url",
+                  "url": "https://instagram.com/thehouseofslocabaia",
+                  "newTab": true
+                },
+                "classes": "pill pill--ghost r-text"
+              },
+              {
+                "id": "n_i7qt1e5e0f",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_fi1jdipgmd",
+                    "type": "paragraph",
+                    "content": {
+                      "tag": "span",
+                      "text": [
+                        {
+                          "text": "TikTok"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": "n_mcf71gehux",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_nek6oezxk3",
+                        "type": "code",
+                        "name": "Pijl",
+                        "content": {
+                          "label": "Pijl",
+                          "code": "<svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg>",
+                          "preview": true
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "span"
+                    },
+                    "classes": "pill__dot"
+                  }
+                ],
+                "content": {},
+                "link": {
+                  "kind": "url",
+                  "url": "https://tiktok.com/@thehouseofslocabaia",
+                  "newTab": true
+                },
+                "classes": "pill pill--ghost r-text d-80"
+              },
+              {
+                "id": "n_vbq5ll0xzk",
+                "type": "code",
+                "name": "Deelknop",
+                "content": {
+                  "label": "Deelknop",
+                  "code": "<button class=\"pill pill--ghost\" id=\"share\" type=\"button\" data-r=\"text\" style=\"--d:160ms\">\n      Share\n      <span class=\"pill__dot\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg></span>\n    </button>",
+                  "preview": true
+                }
+              }
+            ],
+            "content": {
+              "tag": "div"
+            },
+            "classes": "wrap social"
+          },
+          {
+            "id": "n_doc-terms",
+            "type": "section",
+            "name": "Document: Terms and conditions",
+            "children": [
+              {
+                "id": "n_bszgfjn6im",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Terms and conditions"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_20t5kargwq",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "This site is run by "
+                    },
+                    {
+                      "text": "FILL IN: legal name",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", registered at "
+                    },
+                    {
+                      "text": "FILL IN: registered address",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", KvK 80563236. You can reach us at "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": ". By using the site you accept these terms."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_lhuai3l61o",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "What this site is"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_gw1f92ij76",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "An introduction to The House of Slocabaia, a way to become a member of our mailing list, a place to look back at our events, and a shop. What you buy here is covered by the "
+                    },
+                    {
+                      "text": "terms of sale",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-sale"
+                      }
+                    },
+                    {
+                      "text": ", the "
+                    },
+                    {
+                      "text": "shipping terms",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-shipping"
+                      }
+                    },
+                    {
+                      "text": " and your "
+                    },
+                    {
+                      "text": "right to return",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-returns"
+                      }
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_mruqvbn9pg",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Event photos"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_epvdsmg6s8",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "The photos on the events page are ours to share and yours to download for your own use: print them, keep them, post them. Please credit The House of Slocabaia when you post one. Selling them, or using them in an advertisement or any other commercial way, needs our written permission. If you are in a photo and would rather not be, email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " and we take it down."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_e5anbujnv6",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Our work"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_8ekn87o8yg",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "The film, photographs, logos, the SB crest and the texts on this site belong to Slocabaia or to the makers we work with. You may share a link to the site, but you may not copy, reuse or sell the content without our written permission."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_wyho7nuesc",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Membership"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_k9hev6cs78",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Becoming a member is free and you confirm it by email. You can leave at any time through the link in every message. What we do with your address is in the privacy policy."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_baujd1v01y",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Links to other sites"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_l43x6795id",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Instagram and TikTok are run by other companies. Their own terms apply once you follow a link there."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_pr8ajcd5lc",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Liability"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_ejrli0vr13",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "We keep this site accurate and online as well as we can, but we cannot promise that it is always available or free of errors. We are not liable for damage caused by using it, except where the law says otherwise."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_d892xtpqvr",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Applicable law"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_ax7hsvqurq",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Dutch law applies. Disputes go to the competent court in "
+                    },
+                    {
+                      "text": "FILL IN: city",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", unless the law gives you the right to another court."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-sale",
+            "type": "section",
+            "name": "Document: Terms of sale",
+            "children": [
+              {
+                "id": "n_me8ssai56j",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Terms of sale"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_mblo27iefi",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "These terms apply to everything you buy in the shop on this site. The seller is "
+                    },
+                    {
+                      "text": "FILL IN: legal name",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", registered at "
+                    },
+                    {
+                      "text": "FILL IN: registered address",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", KvK 80563236, reachable at "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_n6n8fu4lvl",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Prices"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_9njv0lx7rj",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Every price on the site includes 21% Dutch VAT. Shipping is shown separately in your bag before you pay, and the total you see there is the total you are charged. If a price is obviously wrong, we may cancel the order and refund you in full instead of delivering."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_o275519q38",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Your order"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_o36xd4lt6i",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "An order is a request to buy. The agreement exists once your payment succeeds and we send you the confirmation email with your order number. If a piece turns out to be unavailable after all, we tell you and refund that piece in full within 14 days."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_cl92wf498e",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Paying"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_9emyrnexod",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "You pay straight away, through Mollie, with iDEAL or another method Mollie offers you. We never see your bank login or card number. Nothing is shipped before the money has arrived."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_hmd57uohy9",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Our pieces"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_8nxyzuntzl",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Most of what we sell is made in small runs, often by hand. Small differences in colour, print placement and finish belong to the work and are not faults. Measurements are given as a guide; ask us before you order if a fit matters."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_vfs0nnrynm",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "If something is wrong"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_hp5zz7oyjg",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "You are entitled to goods that match what we described. If a piece arrives damaged or is not what you ordered, email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " within a reasonable time with your order number and a photo and we repair it, replace it or refund it. This is on top of your "
+                    },
+                    {
+                      "text": "right to return",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-returns"
+                      }
+                    },
+                    {
+                      "text": ", and nothing in these terms limits your rights under Dutch consumer law."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_qlyq8gz1e9",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Applicable law"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_imws1lot4t",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Dutch law applies. If you are a consumer you keep the right to bring a dispute before the court where you live."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-shipping",
+            "type": "section",
+            "name": "Document: Shipping and delivery",
+            "children": [
+              {
+                "id": "n_11ksxgg03g",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Shipping and delivery"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_3aun5uh286",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "What it costs"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_cs7xbwne3m",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Shipping is worked out in your bag, by the country you pick, before you pay. The current rates are "
+                    },
+                    {
+                      "text": "FILL IN: rate per zone, or let the dashboard values speak",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": " and they are set in our dashboard, so the amount in your bag is always the current one."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_3c7ujd087d",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "When it goes out"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_mlgqesgi0u",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "We pack and post within "
+                    },
+                    {
+                      "text": "FILL IN: number",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": " working days of your payment. You get an email with your tracking code as soon as the parcel is on its way. Delivery after that is up to the carrier: usually one to two working days inside the Netherlands and two to five in the rest of Europe. The law gives us 30 days at most; if we cannot make that we tell you and you may cancel for a full refund."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_apvfe1cuan",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Where it goes"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_9v8odsnsd8",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "We ship to the countries listed in the bag. If yours is not there, email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " and we will see what is possible."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_yddjb0nxt3",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Picking it up"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_vqoti5t9q5",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "When pickup is offered in the bag you can collect your order yourself instead of paying for shipping. We email you the address and the hours once your payment is in."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_gfcab0h9rc",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "If a parcel does not arrive"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_uhxz3c5y93",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Until a parcel reaches you it is our risk, not yours. Email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " with your order number and we chase the carrier, resend the order or refund it."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-returns",
+            "type": "section",
+            "name": "Document: Right to return",
+            "children": [
+              {
+                "id": "n_xjqz7qpg8b",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Right to return"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_eapzw3dndj",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "If you buy as a consumer you have a legal right to change your mind. This is the Dutch and European right of withdrawal, and it costs you nothing to use."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_zz47gs17b4",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "You have 14 days"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_dvqdu7f2t8",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "You may cancel your order for any reason within 14 days of the day you received it, without giving a reason. Email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " with your order number and say that you are withdrawing, or use the EU model withdrawal form. We confirm the moment we receive it."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_xu0t7rck5l",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Sending it back"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_oki6h3z6c0",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "After telling us, you have another 14 days to send the pieces back to "
+                    },
+                    {
+                      "text": "FILL IN: return address",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ". Send them in a condition we can sell them in: unworn, unwashed, with the tags still on, in the original packaging where you can. You pay the cost of the return shipment; keep the proof of posting until your refund is in."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_w25unrtbm4",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Your money back"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_iau453hl4p",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "We refund everything you paid, including the original shipping cost, within 14 days of receiving the return, or of your proof that you sent it, whichever is earlier. The refund goes back the same way you paid. If you chose a delivery method more expensive than our standard one, we refund our standard rate for it. You are liable only for a drop in value caused by handling the piece more than you would in a shop."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_7ak2d4zcb4",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "What cannot come back"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_io8r4dfvwv",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Pieces made or personalised to your order, and anything sealed for hygiene that you have opened, are excluded by law. We say so on the piece itself before you buy. Gift cards and digital downloads are excluded once used."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-privacy",
+            "type": "section",
+            "name": "Document: Privacy policy",
+            "children": [
+              {
+                "id": "n_dnw69p6oy6",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Privacy policy"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_dueiqtxmlh",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Last updated:",
+                      "bold": true
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "text": "FILL IN: date",
+                      "bold": true,
+                      "italic": true
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_9u455ytv0m",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "This policy explains what we do with your personal data when you visit this site or sign up for our mailing list. We are "
+                    },
+                    {
+                      "text": "FILL IN: legal name",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", registered at "
+                    },
+                    {
+                      "text": "FILL IN: registered address",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ", KvK 80563236. You can reach us at "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_7atbnvlqin",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "What we collect"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_9k6esz1mni",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_b5shomj506",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_1vyrjx0da8",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "What you type into the member form",
+                              "bold": true
+                            },
+                            {
+                              "text": ": your name and email address, and, only if you fill them in, your phone number, city, country and birthday. Name and email are needed to send you the newsletter; the rest you give us voluntarily so we know who we are talking to."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_lorp53blug",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_wuk25h11hm",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Technical data",
+                              "bold": true
+                            },
+                            {
+                              "text": " that every web server receives: your IP address, browser type and the pages you opened. This is needed to serve the site and to keep it secure."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_6m408hz1vs",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_bleedx33xt",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "A visit count",
+                              "bold": true
+                            },
+                            {
+                              "text": ": the server adds one to a daily total when the page is opened. No cookie is set and no IP address or other identifier is stored with it."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_76mc79n8i5",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_rqqc2ao57q",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Analytics data",
+                              "bold": true
+                            },
+                            {
+                              "text": ", and only if you accepted analytics cookies. See the cookie policy for the detail."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_n9obks3x3s",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_x6yy6ci46n",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Order details",
+                              "bold": true
+                            },
+                            {
+                              "text": ", if you buy something: your name, email, phone number, delivery address, what you ordered, what you paid and any note you added. Your payment itself happens at Mollie; we never see your card or bank login, only whether the payment succeeded and which method was used."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  }
+                ],
+                "content": {
+                  "tag": "ul"
+                }
+              },
+              {
+                "id": "n_1mcdov9orf",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "We do not ask for, and do not want, any special category data. Do not send us health data, identity document numbers or payment card numbers by email."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_n077yuqbtp",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Why we use it, and on what basis"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_8zfw6hsgao",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_2y9yr51v1s",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_5cbs8cnfo1",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Sending you the newsletter.",
+                              "bold": true
+                            },
+                            {
+                              "text": " Basis: your consent. You can withdraw it at any time through the unsubscribe link in every message, or by emailing us."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_l4jkfo2pk7",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_es98cqecqv",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Running and securing the site.",
+                              "bold": true
+                            },
+                            {
+                              "text": " Basis: our legitimate interest in a site that works and is not abused."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_gprqx87wwx",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_86gqe6yntp",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Understanding what people look at.",
+                              "bold": true
+                            },
+                            {
+                              "text": " Basis: your consent, through the cookie banner."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  },
+                  {
+                    "id": "n_e7b04id7bu",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_jdlhylvao8",
+                        "type": "paragraph",
+                        "content": {
+                          "tag": "span",
+                          "text": [
+                            {
+                              "text": "Handling your order",
+                              "bold": true
+                            },
+                            {
+                              "text": ": taking the payment, shipping the pieces, answering questions about it and keeping the invoice. Basis: performing our contract with you, and our legal duty to keep records of what we sold."
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "li"
+                    }
+                  }
+                ],
+                "content": {
+                  "tag": "ul"
+                }
+              },
+              {
+                "id": "n_hmvbae4qh4",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Who else sees it"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_3d7l872ijr",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Only the suppliers we need to run this: our hosting provider ("
+                    },
+                    {
+                      "text": "FILL IN: hosting provider",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ") and Resend, which delivers our emails. If you order something, Mollie handles the payment as its own controller under its own privacy statement, and the carrier ("
+                    },
+                    {
+                      "text": "FILL IN: carrier",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": ") receives the address needed to deliver your parcel. They act on our instructions under a processing agreement. We do not sell your data and we do not trade it. "
+                    },
+                    {
+                      "text": "FILL IN: name any transfer outside the EEA and the safeguard used",
+                      "bold": true,
+                      "italic": true
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_g9dq6digru",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "How long we keep it"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_2cvwxc5ge6",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Your member details stay on the list until you unsubscribe, and are removed within 30 days after that. Order details are kept for seven years, because Dutch tax law requires us to keep our books that long. Server logs are kept for "
+                    },
+                    {
+                      "text": "FILL IN: number",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": " months. Analytics data is kept for "
+                    },
+                    {
+                      "text": "FILL IN: number",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": " months."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_xr2ynmm59s",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Your rights"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_8dmai8o9mj",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "You can ask us for a copy of your data, ask us to correct or delete it, ask us to limit what we do with it, or object to it. Email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " and we answer within one month. If you are not happy with how we handled it you can complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) at "
+                    },
+                    {
+                      "text": "autoriteitpersoonsgegevens.nl",
+                      "link": {
+                        "kind": "url",
+                        "url": "https://autoriteitpersoonsgegevens.nl",
+                        "newTab": true
+                      }
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_gsp8j4c3xt",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Changes"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_37dbkh4kqx",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "If this policy changes we post the new version here and update the date at the top."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-faq",
+            "type": "section",
+            "name": "Document: Frequently asked",
+            "children": [
+              {
+                "id": "n_1oknm2v3b3",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Frequently asked"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_7tydjqij78",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "When is the next drop?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_sroy2521xv",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Drops are announced to the mailing list first, then on Instagram. Sign up higher on this page and you hear it before anyone else."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_grbot873qk",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "How do I order, and how do I pay?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_13981fdea5",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Tap a piece in the shop, pick your size, add it to your bag and fill in your address. You pay with iDEAL through Mollie, and you get a confirmation email with your order number the moment the payment lands. The "
+                    },
+                    {
+                      "text": "shipping terms",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-shipping"
+                      }
+                    },
+                    {
+                      "text": " say what it costs and how fast it goes out."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_0l04yrwok4",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Can I send something back?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_32nug83mfd",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Yes, within 14 days of receiving it, no reason needed. Read your "
+                    },
+                    {
+                      "text": "right to return",
+                      "link": {
+                        "kind": "section",
+                        "node": "n_doc-returns"
+                      }
+                    },
+                    {
+                      "text": " for how."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_3tvzbj5klt",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Can I download the photos of an event?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_730nzisfuz",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Yes. Open the events section, tap Download on any photo and you get the full size file. If you are in one and would rather not be, email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " and it comes down."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_u3w5ym0vw0",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Do you make custom pieces?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_x9v5a1bne2",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Yes. Hand painted denim and one off pieces are made to order. Email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": " with what you have in mind and we come back with a price and a timeline."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_86xoiswn76",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Can we collaborate?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_zj9dvt9b8r",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "That is the whole point of the house. Artists, makers, brands and venues: email "
+                    },
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_1wetdcdocd",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Where are you based?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_st2ll00xhv",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Based in the Netherlands. We work with people everywhere."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_33bpqj9kxf",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "How do I reach a human?"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_43d1bxruw8",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "slocabaia@gmail.com",
+                      "link": {
+                        "kind": "email",
+                        "email": "slocabaia@gmail.com"
+                      }
+                    },
+                    {
+                      "text": ". We answer within two working days."
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          },
+          {
+            "id": "n_doc-cookies",
+            "type": "section",
+            "name": "Document: Cookie policy",
+            "children": [
+              {
+                "id": "n_fx7yynqrle",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Cookie policy"
+                    }
+                  ],
+                  "level": 2
+                },
+                "classes": "doc__title"
+              },
+              {
+                "id": "n_itlm7vj03n",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "A cookie is a small file a site stores in your browser. This site uses as few as it can."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_gpen5qja5m",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Necessary"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_tlihdx1t0m",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "One item, stored in your browser under "
+                    },
+                    {
+                      "text": "sloca_consent",
+                      "underline": true
+                    },
+                    {
+                      "text": ", remembers the choice you made in the cookie banner so we do not ask again on every visit. It holds nothing but your answer and the date. It cannot be switched off, because without it we could not honour a no."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_yg7fzin9co",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Analytics, only after you say yes"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_pdjclwaopa",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "If you accept analytics we load "
+                    },
+                    {
+                      "text": "FILL IN: analytics provider",
+                      "bold": true,
+                      "italic": true
+                    },
+                    {
+                      "text": " to count visits and see which pieces people look at. It is never loaded before you accept, and removing your consent stops it on your next page load. "
+                    },
+                    {
+                      "text": "FILL IN: cookie names and lifetimes from your provider",
+                      "bold": true,
+                      "italic": true
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_eqaktkm8cp",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Nothing else"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_d6nna2n5l2",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "There are no advertising cookies, no tracking pixels and no social media trackers on this page. The Instagram and TikTok links are ordinary links: nothing is loaded from those platforms until you click."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_4vrr2y24w1",
+                "type": "heading",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Changing your mind"
+                    }
+                  ],
+                  "level": 3
+                }
+              },
+              {
+                "id": "n_so7c40mj5u",
+                "type": "paragraph",
+                "content": {
+                  "text": [
+                    {
+                      "text": "Use the button below at any time. You can also clear cookies in your browser settings, which resets the banner."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n_vra8898yj0",
+                "type": "code",
+                "name": "Knop: cookiekeuze wijzigen",
+                "content": {
+                  "label": "Knop: cookiekeuze wijzigen",
+                  "code": "<p><button type=\"button\" class=\"pill\" id=\"ck-reset\">Change my cookie choice\n          <span class=\"pill__dot\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\" style=\"width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.8\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg></span>\n        </button></p>",
+                  "preview": true
+                }
+              }
+            ],
+            "content": {
+              "tag": "section"
+            },
+            "classes": "doc"
+          }
+        ]
+      },
+      "seo": {
+        "description": "Slocabaia is a multidisciplinary creative platform that started as a fashion label and is now a house of creativity, culture and community. Est. 2017.",
+        "ogDescription": "A house of creativity, culture and community. Est. 2017.",
+        "ogImage": "a_nzap4vr09k"
+      },
+      "layout": {
+        "header": true,
+        "footer": true
+      }
+    }
+  ],
+  "navigation": {
+    "menus": [
+      {
+        "id": "m_cbzuh23ahe",
+        "name": "Main menu",
+        "items": []
+      }
+    ]
+  },
+  "header": {
+    "id": "n_nav",
+    "type": "section",
+    "name": "Header",
+    "children": [
+      {
+        "id": "n_2tcypvot3c",
+        "type": "link",
+        "content": {
+          "label": "Skip to content"
+        },
+        "link": {
+          "kind": "section",
+          "node": "n_top"
+        },
+        "classes": "skip"
+      },
+      {
+        "id": "n_gg166b6zel",
+        "type": "container",
+        "children": [
+          {
+            "id": "n_z8tcawwmr9",
+            "type": "container",
+            "children": [
+              {
+                "id": "n_5u0yrrutac",
+                "type": "code",
+                "name": "Logo",
+                "content": {
+                  "label": "Logo",
+                  "code": "<svg class=\"mk\" viewBox=\"0 0 577 577\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M33 1L51 3L70 14L160 76L227 128L230 141L225 155L213 166L203 169L197 169L181 162L151 141L128 129L115 128L111 130L106 136L106 142L142 167L162 185L178 205L193 234L208 257L225 278L245 298L263 305L328 319L347 336L358 356L358 364L349 373L319 398L238 477L187 521L159 542L123 564L102 573L81 578L55 578L35 573L14 562L7 556L1 546L1 534L6 522L76 419L127 353L132 350L141 349L152 352L158 356L168 371L169 382L159 403L135 438L128 455L130 468L136 473L141 474L172 431L198 406L225 390L229 382L229 375L225 364L211 345L191 325L163 302L78 211L45 170L20 132L5 99L1 81L1 56L4 41L13 20L23 7L33 1ZM529 1L557 2L565 5L574 13L578 22L578 37L574 50L565 66L413 281L456 326L500 379L532 424L562 478L577 523L578 552L572 568L566 574L557 578L537 577L513 565L361 458L353 447L353 436L358 425L368 416L379 412L389 413L398 417L433 441L458 453L468 453L473 450L477 444L475 437L442 415L416 391L402 372L390 348L370 318L355 300L328 274L321 263L321 256L331 241L343 233L380 216L399 202L417 184L438 156L452 131L455 120L453 111L449 107L441 105L411 147L390 168L370 182L341 197L317 214L269 259L258 261L246 254L233 239L228 225L228 220L233 214L303 144L348 104L395 67L432 42L474 19L511 5L529 1Z\"/></svg>",
+                  "preview": true
+                }
+              },
+              {
+                "id": "n_tezbrs3nk5",
+                "type": "paragraph",
+                "content": {
+                  "tag": "span",
+                  "text": [
+                    {
+                      "text": "Slocabaia"
+                    }
+                  ]
+                }
+              }
+            ],
+            "content": {},
+            "link": {
+              "kind": "section",
+              "node": "n_top"
+            },
+            "classes": "nav__mark"
+          },
+          {
+            "id": "n_ijkjqffcl9",
+            "type": "container",
+            "children": [
+              {
+                "id": "n_pg0f8rps89",
+                "type": "link",
+                "content": {
+                  "label": "About"
+                },
+                "link": {
+                  "kind": "section",
+                  "node": "n_about"
+                }
+              },
+              {
+                "id": "n_32gldkqbye",
+                "type": "code",
+                "name": "Shop, Events, tas",
+                "content": {
+                  "label": "Shop, Events, tas",
+                  "code": "<a href=\"#shop\" class=\"nav__jump\" data-needs=\"shop\" hidden>Shop</a>\n<a href=\"#events\" class=\"nav__jump\" data-needs=\"events\" hidden>Events</a>\n<button class=\"bag__btn\" id=\"bagbtn\" type=\"button\" hidden aria-label=\"Open your bag\">\n        <span class=\"bag__ico\" aria-hidden=\"true\">\n          <svg viewBox=\"0 0 18 18\"><path d=\"M3.6 5.9h10.8l-.9 9H4.5l-.9-9Z\"/><path d=\"M6.6 5.9V4.4a2.4 2.4 0 0 1 4.8 0v1.5\"/></svg>\n        </span>\n        <span class=\"bag__n\" id=\"bagn\">0</span>\n      </button>",
+                  "preview": true
+                }
+              },
+              {
+                "id": "n_14th6aiqt0",
+                "type": "container",
+                "children": [
+                  {
+                    "id": "n_t7602vq8af",
+                    "type": "paragraph",
+                    "content": {
+                      "tag": "span",
+                      "text": [
+                        {
+                          "text": "Become a member"
+                        }
+                      ]
+                    },
+                    "classes": "pill__long"
+                  },
+                  {
+                    "id": "n_al3sdralle",
+                    "type": "paragraph",
+                    "content": {
+                      "tag": "span",
+                      "text": [
+                        {
+                          "text": "Member"
+                        }
+                      ]
+                    },
+                    "classes": "pill__short"
+                  },
+                  {
+                    "id": "n_iu6qv21h1i",
+                    "type": "container",
+                    "children": [
+                      {
+                        "id": "n_5cqq5qh41l",
+                        "type": "code",
+                        "name": "Pijl",
+                        "content": {
+                          "label": "Pijl",
+                          "code": "<svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg>",
+                          "preview": true
+                        }
+                      }
+                    ],
+                    "content": {
+                      "tag": "span"
+                    },
+                    "classes": "pill__dot"
+                  }
+                ],
+                "content": {},
+                "link": {
+                  "kind": "section",
+                  "node": "n_member"
+                },
+                "classes": "pill"
+              }
+            ],
+            "content": {
+              "tag": "nav"
+            },
+            "classes": "nav__links"
+          }
+        ],
+        "content": {
+          "tag": "div"
+        },
+        "classes": "wrap nav__inner"
+      },
+      {
+        "id": "n_idb4lrgdgl",
+        "type": "container",
+        "children": [],
+        "content": {
+          "tag": "div"
+        },
+        "classes": "nav__bar"
+      }
+    ],
+    "content": {
+      "tag": "header"
+    },
+    "classes": "nav"
+  },
+  "footer": {
+    "id": "n_footer",
+    "type": "section",
+    "name": "Footer",
+    "children": [
+      {
+        "id": "n_molxnmoelb",
+        "type": "container",
+        "children": [
+          {
+            "id": "n_q3p1yr57ok",
+            "type": "link",
+            "content": {
+              "label": "Terms & conditions"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-terms"
+            }
+          },
+          {
+            "id": "n_vc18109fja",
+            "type": "link",
+            "content": {
+              "label": "Terms of sale"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-sale"
+            }
+          },
+          {
+            "id": "n_t7t96zp3l8",
+            "type": "link",
+            "content": {
+              "label": "Shipping"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-shipping"
+            }
+          },
+          {
+            "id": "n_1m5rgo1boa",
+            "type": "link",
+            "content": {
+              "label": "Returns"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-returns"
+            }
+          },
+          {
+            "id": "n_iwv8uote9m",
+            "type": "link",
+            "content": {
+              "label": "Privacy policy"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-privacy"
+            }
+          },
+          {
+            "id": "n_5b4ubpsd10",
+            "type": "link",
+            "content": {
+              "label": "FAQ"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-faq"
+            }
+          },
+          {
+            "id": "n_1jorjhljs7",
+            "type": "link",
+            "content": {
+              "label": "Cookie settings"
+            },
+            "link": {
+              "kind": "section",
+              "node": "n_doc-cookies"
+            }
+          }
+        ],
+        "content": {
+          "tag": "div"
+        },
+        "classes": "foot__inner"
+      },
+      {
+        "id": "n_bqehecgxyy",
+        "type": "container",
+        "children": [
+          {
+            "id": "n_ywsr7dha36",
+            "type": "container",
+            "children": [
+              {
+                "id": "n_mhb7iy1ovk",
+                "type": "code",
+                "name": "Logo",
+                "content": {
+                  "label": "Logo",
+                  "code": "<svg class=\"mk\" viewBox=\"0 0 577 577\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M33 1L51 3L70 14L160 76L227 128L230 141L225 155L213 166L203 169L197 169L181 162L151 141L128 129L115 128L111 130L106 136L106 142L142 167L162 185L178 205L193 234L208 257L225 278L245 298L263 305L328 319L347 336L358 356L358 364L349 373L319 398L238 477L187 521L159 542L123 564L102 573L81 578L55 578L35 573L14 562L7 556L1 546L1 534L6 522L76 419L127 353L132 350L141 349L152 352L158 356L168 371L169 382L159 403L135 438L128 455L130 468L136 473L141 474L172 431L198 406L225 390L229 382L229 375L225 364L211 345L191 325L163 302L78 211L45 170L20 132L5 99L1 81L1 56L4 41L13 20L23 7L33 1ZM529 1L557 2L565 5L574 13L578 22L578 37L574 50L565 66L413 281L456 326L500 379L532 424L562 478L577 523L578 552L572 568L566 574L557 578L537 577L513 565L361 458L353 447L353 436L358 425L368 416L379 412L389 413L398 417L433 441L458 453L468 453L473 450L477 444L475 437L442 415L416 391L402 372L390 348L370 318L355 300L328 274L321 263L321 256L331 241L343 233L380 216L399 202L417 184L438 156L452 131L455 120L453 111L449 107L441 105L411 147L390 168L370 182L341 197L317 214L269 259L258 261L246 254L233 239L228 225L228 220L233 214L303 144L348 104L395 67L432 42L474 19L511 5L529 1Z\"/></svg>",
+                  "preview": true
+                }
+              }
+            ],
+            "content": {
+              "tag": "span"
+            },
+            "classes": "foot__mk"
+          },
+          {
+            "id": "n_kkdlaaar8s",
+            "type": "paragraph",
+            "content": {
+              "text": [
+                {
+                  "text": "© 2026 Slocabaia. All rights reserved."
+                }
+              ]
+            },
+            "classes": "foot__legal"
+          },
+          {
+            "id": "n_1biqgmjt3n",
+            "type": "container",
+            "children": [
+              {
+                "id": "n_edxk7wvfsk",
+                "type": "container",
+                "children": [],
+                "content": {
+                  "tag": "span"
+                },
+                "classes": "foot__krmIco"
+              },
+              {
+                "id": "n_wiuj1dx767",
+                "type": "paragraph",
+                "content": {
+                  "tag": "span",
+                  "text": [
+                    {
+                      "text": "Built by KRM Krueger"
+                    }
+                  ]
+                },
+                "classes": "sr-only"
+              }
+            ],
+            "content": {},
+            "link": {
+              "kind": "url",
+              "url": "https://krmkrueger.com",
+              "newTab": true
+            },
+            "classes": "foot__krm"
+          }
+        ],
+        "content": {
+          "tag": "div"
+        },
+        "classes": "foot__base"
+      }
+    ],
+    "content": {
+      "tag": "footer"
+    },
+    "classes": "wrap foot"
+  },
+  "tokens": {
+    "colors": [
+      {
+        "id": "background",
+        "name": "Void",
+        "value": "#050505"
+      },
+      {
+        "id": "surface",
+        "name": "Char",
+        "value": "#121212"
+      },
+      {
+        "id": "text",
+        "name": "Bone",
+        "value": "#f2efe8"
+      },
+      {
+        "id": "muted",
+        "name": "Ash",
+        "value": "#8c877e"
+      },
+      {
+        "id": "accent",
+        "name": "Ember",
+        "value": "#ff5e14"
+      },
+      {
+        "id": "moss",
+        "name": "Moss",
+        "value": "#12400f"
+      }
+    ],
+    "fonts": [
+      {
+        "id": "text",
+        "name": "Mona Sans",
+        "family": "'Mona Sans Variable'",
+        "fallback": "'Helvetica Neue', Arial, system-ui, sans-serif"
+      },
+      {
+        "id": "display",
+        "name": "Hubot Sans",
+        "family": "'Hubot Sans Variable'",
+        "fallback": "'Arial Black', system-ui, sans-serif"
+      }
+    ],
+    "text": [
+      {
+        "id": "h1",
+        "name": "Heading 1",
+        "font": "$fonts.display",
+        "size": "96px",
+        "weight": 900,
+        "lineHeight": 0.86,
+        "letterSpacing": "-0.02em",
+        "transform": "uppercase",
+        "mobile": {
+          "size": "44px"
+        }
+      },
+      {
+        "id": "h2",
+        "name": "Heading 2",
+        "font": "$fonts.display",
+        "size": "52px",
+        "weight": 900,
+        "lineHeight": 0.9,
+        "letterSpacing": "-0.01em",
+        "transform": "uppercase",
+        "mobile": {
+          "size": "32px"
+        }
+      },
+      {
+        "id": "h3",
+        "name": "Heading 3",
+        "font": "$fonts.text",
+        "size": "11px",
+        "weight": 700,
+        "lineHeight": 1.4,
+        "letterSpacing": "0.22em",
+        "transform": "uppercase"
+      },
+      {
+        "id": "body",
+        "name": "Paragraph",
+        "font": "$fonts.text",
+        "size": "17px",
+        "weight": 400,
+        "lineHeight": 1.6,
+        "letterSpacing": "0px"
+      },
+      {
+        "id": "small",
+        "name": "Small",
+        "font": "$fonts.text",
+        "size": "11px",
+        "weight": 600,
+        "lineHeight": 1.4,
+        "letterSpacing": "0.22em",
+        "transform": "uppercase"
+      }
+    ],
+    "spacing": [
+      {
+        "id": "xs",
+        "name": "Extra small",
+        "value": "4px"
+      },
+      {
+        "id": "sm",
+        "name": "Small",
+        "value": "8px"
+      },
+      {
+        "id": "md",
+        "name": "Medium",
+        "value": "16px"
+      },
+      {
+        "id": "lg",
+        "name": "Large",
+        "value": "32px"
+      },
+      {
+        "id": "xl",
+        "name": "Extra large",
+        "value": "64px"
+      }
+    ],
+    "radius": [
+      {
+        "id": "none",
+        "name": "None",
+        "value": "0px"
+      },
+      {
+        "id": "sm",
+        "name": "Small",
+        "value": "4px"
+      },
+      {
+        "id": "md",
+        "name": "Medium",
+        "value": "8px"
+      },
+      {
+        "id": "full",
+        "name": "Round",
+        "value": "999px"
+      }
+    ],
+    "shadows": [
+      {
+        "id": "soft",
+        "name": "Soft",
+        "value": "0px 4px 16px rgba(0, 0, 0, 0.08)"
+      },
+      {
+        "id": "strong",
+        "name": "Strong",
+        "value": "0px 12px 40px rgba(0, 0, 0, 0.18)"
+      }
+    ]
+  },
+  "components": [],
+  "assets": [
+    {
+      "id": "a_78mdl87h4k",
+      "kind": "image",
+      "name": "hero-poster.jpg",
+      "file": "assets/hero-poster.jpg",
+      "mime": "image/jpeg",
+      "size": 43448,
+      "width": 1920,
+      "height": 1080,
+      "added": "2026-11-30T16:02:41.522Z"
+    },
+    {
+      "id": "a_xs80rlx0lk",
+      "kind": "video",
+      "name": "hero-720.mp4",
+      "file": "assets/hero-720.mp4",
+      "mime": "video/mp4",
+      "size": 4165011,
+      "added": "2026-11-30T16:02:41.568Z"
+    },
+    {
+      "id": "a_wjvdmu3m9v",
+      "kind": "video",
+      "name": "hero-1080.mp4",
+      "file": "assets/hero-1080.mp4",
+      "mime": "video/mp4",
+      "size": 8616337,
+      "added": "2026-11-30T16:02:41.569Z"
+    },
+    {
+      "id": "a_3bkpnrv8dz",
+      "kind": "font",
+      "name": "hubot-sans-vietnamese-wght-normal.woff2",
+      "file": "assets/hubot-sans-vietnamese-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 9064,
+      "added": "2026-11-30T16:02:41.608Z"
+    },
+    {
+      "id": "a_fsq188b03y",
+      "kind": "font",
+      "name": "hubot-sans-latin-ext-wght-normal.woff2",
+      "file": "assets/hubot-sans-latin-ext-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 18572,
+      "added": "2026-11-30T16:02:41.608Z"
+    },
+    {
+      "id": "a_72yqw0pnww",
+      "kind": "font",
+      "name": "hubot-sans-latin-wght-normal.woff2",
+      "file": "assets/hubot-sans-latin-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 48284,
+      "added": "2026-11-30T16:02:41.608Z"
+    },
+    {
+      "id": "a_hbfgy927cx",
+      "kind": "font",
+      "name": "mona-sans-vietnamese-wght-normal.woff2",
+      "file": "assets/mona-sans-vietnamese-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 7152,
+      "added": "2026-11-30T16:02:41.612Z"
+    },
+    {
+      "id": "a_v4urnq1yxg",
+      "kind": "font",
+      "name": "mona-sans-latin-ext-wght-normal.woff2",
+      "file": "assets/mona-sans-latin-ext-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 15524,
+      "added": "2026-11-30T16:02:41.612Z"
+    },
+    {
+      "id": "a_fospwcf0su",
+      "kind": "font",
+      "name": "mona-sans-latin-wght-normal.woff2",
+      "file": "assets/mona-sans-latin-wght-normal.woff2",
+      "mime": "font/woff2",
+      "size": 39788,
+      "added": "2026-11-30T16:02:41.612Z"
+    },
+    {
+      "id": "a_9z71had098",
+      "kind": "image",
+      "name": "krm-icon.png",
+      "file": "assets/krm-icon.png",
+      "mime": "image/png",
+      "size": 3255,
+      "width": 120,
+      "height": 96,
+      "added": "2026-11-30T16:02:41.612Z"
+    },
+    {
+      "id": "a_nzap4vr09k",
+      "kind": "image",
+      "name": "og.jpg",
+      "file": "assets/og.jpg",
+      "mime": "image/jpeg",
+      "size": 43389,
+      "width": 1200,
+      "height": 630,
+      "added": "2026-11-30T16:02:41.676Z"
+    },
+    {
+      "id": "a_jraj1x3syb",
+      "kind": "image",
+      "name": "apple-touch-icon.png",
+      "file": "assets/apple-touch-icon.png",
+      "mime": "image/png",
+      "size": 10026,
+      "width": 180,
+      "height": 180,
+      "added": "2026-11-30T16:02:41.725Z"
+    },
+    {
+      "id": "a_76udcwzg0w",
+      "kind": "image",
+      "name": "favicon.svg",
+      "file": "assets/favicon.svg",
+      "mime": "image/svg+xml",
+      "size": 1347,
+      "added": "2026-11-30T16:02:41.768Z"
+    }
+  ],
+  "cms": {
+    "collections": []
+  },
+  "breakpoints": [
+    {
+      "id": "desktop",
+      "label": "Desktop",
+      "max": null,
+      "preview": 1280
+    },
+    {
+      "id": "tablet",
+      "label": "Tablet",
+      "max": 1024,
+      "preview": 768
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile",
+      "max": 767,
+      "preview": 390
+    }
+  ],
+  "settings": {
+    "title": "The House of Slocabaia",
+    "titleTemplate": "%s | Slocabaia",
+    "language": "en",
+    "favicon": "a_76udcwzg0w",
+    "domain": "slocabaia.com",
+    "redirects": [],
+    "robots": {
+      "index": true
+    },
+    "code": {
+      "head": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<meta name=\"theme-color\" content=\"#050505\">\n<!-- Motion is opt-in: without JS (or if the script fails) the page renders complete and static. -->\n<script>document.documentElement.classList.add('js')</script>\n<meta property=\"og:site_name\" content=\"Slocabaia\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<link rel=\"apple-touch-icon\" href=\"/assets/apple-touch-icon.png\">",
+      "body": "<!-- the slow glow behind the page, the film grain over it, the vignette -->\n<canvas id=\"ambient\" aria-hidden=\"true\"></canvas>\n<canvas id=\"grain\" aria-hidden=\"true\"></canvas>\n<div class=\"vignette\" aria-hidden=\"true\"></div>\n<!-- the sheet: the documents and the shop open in it -->\n<div class=\"sheet\" id=\"sheet\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sheet-title\" hidden>\n  <div class=\"sheet__scrim\" data-close></div>\n  <div class=\"sheet__panel\">\n    <div class=\"sheet__head\">\n      <h2 id=\"sheet-title\">Document</h2>\n      <button class=\"sheet__x\" type=\"button\" data-close aria-label=\"Close\">\n        <svg viewBox=\"0 0 13 13\"><path d=\"M1 1l11 11M12 1L1 12\"/></svg>\n      </button>\n    </div>\n    <div class=\"sheet__body\" id=\"sheet-body\" tabindex=\"-1\"></div>\n  </div>\n</div>\n<!-- the cookie banner: refusing is exactly as easy as accepting -->\n<div class=\"cookie\" id=\"cookie\" role=\"dialog\" aria-modal=\"false\" aria-labelledby=\"cookie-h\">\n  <div class=\"cookie__inner\">\n    <h2 id=\"cookie-h\">Cookies</h2>\n    <p>\n      This site needs a few cookies to work at all. We would also like to place analytics cookies to\n      see which pieces people look at. Those are only placed if you say yes, and the site works just\n      the same if you say no.\n    </p>\n    <div class=\"cookie__row\">\n      <button class=\"cookie__btn cookie__btn--yes\" type=\"button\" id=\"ck-yes\">Accept analytics</button>\n      <button class=\"cookie__btn cookie__btn--no\" type=\"button\" id=\"ck-no\">Only necessary</button>\n    </div>\n    <button class=\"cookie__more\" type=\"button\" data-sheet=\"cookies\">Read the cookie policy</button>\n  </div>\n</div>",
+      "files": [
+        {
+          "id": "cf_u8n0bjdat4",
+          "name": "site.css",
+          "text": "/* the fonts, from the files in assets/ (the same as the old page loaded from jsDelivr) */\n\n/* hubot-sans-vietnamese-wght-normal */\n@font-face {\n  font-family: 'Hubot Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/hubot-sans-vietnamese-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;\n}\n\n/* hubot-sans-latin-ext-wght-normal */\n@font-face {\n  font-family: 'Hubot Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/hubot-sans-latin-ext-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n/* hubot-sans-latin-wght-normal */\n@font-face {\n  font-family: 'Hubot Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/hubot-sans-latin-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n/* mona-sans-vietnamese-wght-normal */\n@font-face {\n  font-family: 'Mona Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/mona-sans-vietnamese-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;\n}\n\n/* mona-sans-latin-ext-wght-normal */\n@font-face {\n  font-family: 'Mona Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/mona-sans-latin-ext-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;\n}\n\n/* mona-sans-latin-wght-normal */\n@font-face {\n  font-family: 'Mona Sans Variable';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 200 900;\n  src: url(assets/mona-sans-latin-wght-normal.woff2) format('woff2-variations');\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n/* ============================================================\n   CANVAS: its own starting points undone where the hand-written page had the browser's\n   (before the page's own stylesheet, so its rules still win over these)\n   ============================================================ */\nh1, h2, h3, h4, h5, h6 { font-weight: bold; }\nh1 { font-size: 2em; margin: .67em 0; } h2 { font-size: 1.5em; margin: .83em 0; } h3 { font-size: 1.17em; margin: 1em 0; }\nh4 { margin: 1.33em 0; } h5 { font-size: .83em; margin: 1.67em 0; } h6 { font-size: .67em; margin: 2.33em 0; }\np { margin: 1em 0; }\n/* the page was plain blocks: no column of Canvas' own, no box that places what is inside it */\n.cv-page, .cv-main { display: block; }\n.cv-page { min-height: 0; }\n.cv-box { position: static; min-width: auto; }\nimg, video { min-width: auto; min-height: auto; }\n\n/* ============================================================\n   THE PAGE'S OWN STYLESHEET (from the hand-written index.html)\n   ============================================================ */\n\n/* ==========================================================================\n   THE HOUSE OF SLOCABAIA\n   Noir ground, ember signal, one moss band. Hubot Sans for statements,\n   Mona Sans condensed for everything technical. Built after the KRM Krueger\n   system: gradients and glow instead of flat fills, motion opt-in per element.\n   ========================================================================== */\n\n:root{\n  /* ground */\n  --void:var(--c-background, #050505);\n  --ink:#0a0a0a;\n  --char:var(--c-surface, #121212);\n  --slate:#1b1b1b;\n\n  /* light */\n  --bone:var(--c-text, #f2efe8);\n  --bone-2:#cfcabf;\n  --ash:var(--c-muted, #8c877e);\n  --ash-2:#5d5952;\n\n  /* signal */\n  --ember:var(--c-accent, #ff5e14);\n  --ember-hot:#ff8a4c;\n  --ember-deep:#a83c07;\n\n  /* the one band */\n  --moss:var(--c-moss, #12400f);\n  --moss-deep:#061a06;\n\n  --line:rgb(242 239 232 / .14);\n  --line-soft:rgb(242 239 232 / .07);\n\n  --f-display:'Hubot Sans Variable','Hubot Sans','Archivo','Arial Black',system-ui,sans-serif;\n  --f-text:'Mona Sans Variable','Mona Sans','Helvetica Neue',Arial,system-ui,sans-serif;\n\n  --ease-out:cubic-bezier(.16,1,.3,1);\n  --ease-io:cubic-bezier(.7,0,.2,1);\n\n  --margin:max(clamp(20px,4.4vw,72px), env(safe-area-inset-left), env(safe-area-inset-right));\n  --gutter:clamp(14px,1.6vw,28px);\n  --max:1320px;\n\n  --t-meta:11px;\n  --t-small:13px;\n  --t-body:clamp(15.5px,.22vw + 14.6px,17.5px);\n  --t-lead:clamp(17px,.6vw + 14.5px,23px);\n  --t-m:clamp(26px,2.4vw + 16px,52px);\n  --t-l:clamp(38px,5.4vw + 8px,96px);\n  --t-xl:clamp(40px,11.2vw,210px);\n}\n\n*,*::before,*::after{box-sizing:border-box}\n/* an element the script hides stays hidden, whatever display its own rule gives it */\n[hidden]{display:none!important}\n\nhtml{\n  background:var(--void);\n  color:var(--bone);\n  -webkit-text-size-adjust:100%;\n  scroll-behavior:smooth;\n}\n\nbody{\n  margin:0;\n  min-height:100svh;\n  font-family:var(--f-text);\n  font-size:var(--t-body);\n  font-weight:400;\n  line-height:1.6;\n  -webkit-font-smoothing:antialiased;\n  -moz-osx-font-smoothing:grayscale;\n  overflow-x:clip;\n}\n\nimg,video{display:block;max-width:100%}\na{color:inherit;text-decoration:none}\nbutton{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}\n::selection{background:var(--ember);color:var(--void)}\n\n:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:2px}\n\n.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--margin)}\n\n.skip{\n  position:absolute;left:-9999px;top:0;z-index:200;\n  background:var(--ember);color:var(--void);padding:12px 18px;font-weight:700;\n}\n.skip:focus{left:12px;top:12px}\n.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}\n\n/* ---------- type helpers ---------- */\n\n.meta{\n  font-family:var(--f-text);\n  font-size:var(--t-meta);\n  font-weight:600;\n  font-stretch:82%;\n  letter-spacing:.22em;\n  text-transform:uppercase;\n  color:var(--ash);\n}\n\n.display{\n  font-family:var(--f-display);\n  font-weight:900;\n  font-stretch:112%;\n  line-height:.86;\n  letter-spacing:-.02em;\n  text-transform:uppercase;\n  margin:0;\n}\n\n/* ---------- film grain, laid over everything ---------- */\n\n#grain{\n  position:fixed;inset:0;z-index:90;\n  pointer-events:none;\n  opacity:.42;\n  mix-blend-mode:overlay;\n}\n\n/* ---------- ambient glow, the slow drift behind the page ---------- */\n\n#ambient{\n  position:fixed;inset:0;z-index:0;\n  pointer-events:none;\n  opacity:.85;\n}\n\n.cv-main{position:relative;z-index:1}\n\n/* ---------- vignette ---------- */\n\n.vignette{\n  position:fixed;inset:0;z-index:88;pointer-events:none;\n  background:radial-gradient(120% 85% at 50% 42%, transparent 38%, rgb(0 0 0 / .38) 78%, rgb(0 0 0 / .72) 100%);\n}\n\n/* ==========================================================================\n   HEADER\n   ========================================================================== */\n\n.nav{\n  position:fixed;inset:0 0 auto;z-index:80;\n  height:64px;\n  display:flex;align-items:center;\n  transition:background .5s var(--ease-out), backdrop-filter .5s var(--ease-out), border-color .5s;\n  border-bottom:1px solid transparent;\n}\n.nav.is-stuck{\n  background:rgb(5 5 5 / .72);\n  backdrop-filter:blur(14px) saturate(1.1);\n  border-bottom-color:var(--line-soft);\n}\n.nav__inner{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%}\n.nav__mark{\n  display:inline-flex;align-items:center;gap:9px;\n  font-family:var(--f-display);font-weight:900;font-stretch:110%;\n  font-size:14px;letter-spacing:.14em;text-transform:uppercase;\n}\n/* the house mark, same ink as the word next to it */\n.mk{width:1.5em;height:1.5em;flex:0 0 auto;display:block}\n@media (max-width:430px){ .nav__mark .mk{width:1.7em;height:1.7em} }\n.nav__links{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}\n.nav__links a{\n  font-size:var(--t-meta);font-weight:600;font-stretch:82%;\n  letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2);\n  transition:color .3s var(--ease-out);\n}\n.nav__links a:hover{color:var(--ember)}\n@media (max-width:640px){ .nav__links a:not(.pill){display:none} }\n.pill__short{display:none}\n@media (max-width:430px){\n  .nav__links .pill{padding:9px 9px 9px 16px;font-size:12px}\n  .nav__links .pill__long{display:none}\n  .nav__links .pill__short{display:inline}\n  .nav__mark{font-size:13px;letter-spacing:.1em}\n}\n\n/* the ember progress hairline */\n.nav__bar{\n  position:absolute;left:0;bottom:-1px;height:2px;width:0%;\n  background:linear-gradient(90deg,var(--ember-deep),var(--ember),var(--ember-hot));\n  box-shadow:0 0 18px rgb(255 94 20 / .55);\n}\n\n/* ==========================================================================\n   PILL BUTTON, the one interactive shape on the page\n   ========================================================================== */\n\n.pill{\n  --pill-bg:var(--ember);\n  --pill-fg:var(--void);\n  display:inline-flex;align-items:center;gap:12px;\n  padding:11px 11px 11px 22px;\n  border-radius:999px;\n  background:var(--pill-bg);color:var(--pill-fg);\n  font-size:var(--t-small);font-weight:700;font-stretch:88%;\n  letter-spacing:.04em;\n  white-space:nowrap;\n  border:1px solid transparent;\n  transition:transform .45s var(--ease-out), box-shadow .45s var(--ease-out), background .3s;\n  will-change:transform;\n}\n.pill:hover{transform:translateY(-2px);box-shadow:0 10px 34px rgb(255 94 20 / .3)}\n.pill:active{transform:translateY(0)}\n.pill__dot{\n  display:grid;place-items:center;\n  width:26px;height:26px;border-radius:50%;\n  background:var(--void);color:var(--bone);\n  flex:0 0 auto;\n}\n.pill__dot svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.8}\n.pill--ghost{\n  --pill-bg:transparent;--pill-fg:var(--bone);\n  border-color:var(--line);\n}\n.pill--ghost:hover{--pill-bg:rgb(242 239 232 / .06);box-shadow:none}\n.pill--ghost .pill__dot{background:var(--bone);color:var(--void)}\n\n/* ==========================================================================\n   HERO\n   ========================================================================== */\n\n.hero{\n  position:relative;\n  min-height:100svh;\n  display:grid;\n  place-items:center;\n  overflow:hidden;\n  isolation:isolate;\n}\n\n/* layer 1, the video breathing dimly behind the frame */\n.hero__bed{position:absolute;inset:0;z-index:0;overflow:hidden}\n/* the poster frame sits underneath; the video covers it. If the video fails,\n   the script hides it and the frame remains. */\n.hero__bed > img,.hero__bed > video{position:absolute;inset:0}\n/* iOS paints a big play glyph over a paused video without controls; the still stays clean */\n.hero__bed video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}\n.hero__bed video::-webkit-media-controls{display:none!important}\n.hero__bed video,.hero__bed img{\n  width:100%;height:100%;object-fit:cover;object-position:50% 60%;\n  /* only a light seat into the noir page: the film has its own grade and\n     carries no overlaid type, so it no longer needs to be pushed down */\n  filter:contrast(1.02) brightness(.86);\n}\n.hero__bed::after{\n  content:\"\";position:absolute;inset:0;\n  background:\n    radial-gradient(90% 70% at 50% 34%, rgb(255 94 20 / .10), transparent 62%),\n    linear-gradient(180deg, rgb(5 5 5 / .55) 0%, rgb(5 5 5 / .2) 34%, rgb(5 5 5 / .82) 82%, var(--void) 100%);\n}\n\n/* layer 2, the signature. the wordmark is set in live type, revealed letter by\n   letter on load, and tracked out on a slow dolly as the hero leaves. */\n.hero__stage{\n  position:relative;z-index:2;\n  width:100%;max-width:100%;min-width:0;\n  display:grid;justify-items:center;gap:clamp(14px,2.4vh,30px);\n  text-align:center;\n  padding-inline:var(--margin);\n  transform:translateY(calc(-1 * clamp(12px,3vh,42px)));\n}\n\n.hero__word{\n  display:flex;justify-content:center;\n  font-family:var(--f-display);\n  font-weight:900;\n  font-stretch:125%;\n  font-size:var(--t-xl);\n  line-height:.84;\n  letter-spacing:var(--track,-.012em);\n  text-transform:uppercase;\n  color:var(--bone);\n  margin:0;\n  text-shadow:0 6px 60px rgb(0 0 0 / .7);\n  will-change:letter-spacing;\n}\n.hero__word .ltr{display:inline-block;overflow:hidden;vertical-align:bottom}\n.hero__word .ltr > span{display:inline-block;transform:translateY(102%)}\n@media (prefers-reduced-motion:no-preference){\n  .ready .hero__word .ltr > span{\n    transform:none;\n    transition:transform 1.05s var(--ease-out);\n    transition-delay:var(--d,0ms);\n  }\n}\n@media (prefers-reduced-motion:reduce){\n  .hero__word .ltr > span{transform:none}\n}\n\n.hero__kicker{\n  font-family:var(--f-display);\n  font-weight:800;font-stretch:104%;\n  font-size:clamp(12px,1.5vw,20px);\n  letter-spacing:.34em;\n  text-transform:uppercase;\n  color:var(--bone);\n  text-shadow:0 2px 30px rgb(0 0 0 / .8);\n}\n\n/* the hero hands off to the manifesto through a gradient, never a hard cut */\n.hero::after{\n  content:\"\";position:absolute;left:0;right:0;bottom:0;height:26vh;z-index:2;\n  pointer-events:none;\n  background:linear-gradient(180deg,transparent,var(--void) 92%);\n}\n\n/* Phones and other portrait screens: a 16:9 film cover-cropped to a tall screen\n   shows only its centre quarter and cuts the burnt-in title cards. There the\n   header becomes the whole landscape frame instead, directly under the nav. */\n@media (max-aspect-ratio: 1/1){\n  .hero{min-height:0;aspect-ratio:16/9;margin-top:64px}\n  .hero__bed video,.hero__bed img{object-position:50% 50%}\n  /* nothing sits on the band, so it needs no darkening and no fade-out */\n  .hero__bed::after,.hero::after{display:none}\n}\n\n/* the pause button, bottom right of the film. Anything that moves for longer than five\n   seconds needs a way to stop it (WCAG 2.2.2). */\n.hero__pause{\n  position:absolute;z-index:3;\n  right:max(var(--margin), env(safe-area-inset-right));\n  bottom:clamp(16px,3.2vh,34px);\n  width:32px;height:32px;border-radius:50%;\n  display:grid;place-items:center;\n  background:rgb(5 5 5 / .42);\n  border:1px solid rgb(242 239 232 / .3);\n  color:var(--bone);\n  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);\n  cursor:pointer;\n  transition:background .3s var(--ease-out),border-color .3s var(--ease-out),color .3s var(--ease-out);\n}\n.hero__pause[hidden]{display:none}\n.hero__pause:hover{background:rgb(5 5 5 / .64);border-color:var(--ember);color:var(--ember)}\n.hero__pause:focus-visible{outline:2px solid var(--ember);outline-offset:3px}\n/* the circle is small, the touch area around it stays 44px */\n.hero__pause::after{content:\"\";position:absolute;inset:-6px;border-radius:50%}\n.hero__pause svg{width:12px;height:12px}\n.hero__pause .i-pause{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}\n.hero__pause .i-play{fill:currentColor;display:none}\n.hero__pause.is-paused .i-pause{display:none}\n.hero__pause.is-paused .i-play{display:block}\n@media (max-aspect-ratio: 1/1){\n  .hero__pause{right:12px;bottom:12px}\n}\n\n/* ==========================================================================\n   MANIFESTO\n   ========================================================================== */\n\n.manifesto{\n  position:relative;\n  padding-block:clamp(84px,15vh,190px) clamp(76px,13vh,160px);\n  text-align:center;\n  overflow:hidden;\n}\n.manifesto::before{\n  content:\"\";position:absolute;inset:-20% -10% auto;height:120%;\n  pointer-events:none;\n  background:radial-gradient(52% 48% at 50% 30%, rgb(255 94 20 / .085), transparent 70%);\n}\n.manifesto__inner{position:relative;max-width:74ch;margin-inline:auto}\n/* spaced out on the owners' request (2026-09-14): more air between lines and paragraphs */\n.manifesto p{\n  font-size:var(--t-lead);\n  line-height:1.9;\n  letter-spacing:.01em;\n  color:var(--bone);\n  margin:0 0 1.7em;\n  text-wrap:pretty;\n}\n.manifesto p:last-of-type{margin-bottom:0}\n.manifesto p :is(.handle,strong){color:var(--ember);font-weight:600}\n\n.stamp{\n  display:flex;flex-wrap:wrap;justify-content:center;\n  gap:10px clamp(24px,5vw,64px);\n  margin-top:clamp(38px,6vh,68px);\n  padding-top:clamp(24px,4vh,40px);\n  border-top:1px solid var(--line-soft);\n}\n.stamp span{\n  font-family:var(--f-text);\n  font-size:var(--t-meta);font-weight:700;font-stretch:78%;\n  letter-spacing:.26em;text-transform:uppercase;color:var(--bone-2);\n}\n.stamp :is(b,strong){color:var(--ember);font-weight:700}\n\n/* Portrait screens: the hero is only a 16:9 band there, so the manifesto tucks in close\n   under it instead of floating in a screen-high field of black (15vh is 128px on a phone). */\n@media (max-aspect-ratio: 1/1){\n  .manifesto{padding-block:clamp(44px,7vw,80px) clamp(40px,6vw,72px)}\n  .stamp{margin-top:28px;padding-top:20px}\n}\n\n/* ==========================================================================\n   MEMBER BAND, the one moss field on the page\n   ========================================================================== */\n\n.member{\n  position:relative;\n  overflow:hidden;\n  background:\n    radial-gradient(80% 120% at 12% 0%, #1a5416 0%, var(--moss) 44%, var(--moss-deep) 100%);\n}\n.member::before{\n  content:\"\";position:absolute;inset:0;pointer-events:none;\n  background:\n    radial-gradient(60% 90% at 88% 108%, rgb(255 94 20 / .16), transparent 64%),\n    linear-gradient(180deg, rgb(5 5 5 / .42), transparent 22%, transparent 78%, rgb(5 5 5 / .42));\n}\n.member__inner{\n  position:relative;\n  display:flex;align-items:center;justify-content:space-between;\n  flex-wrap:wrap;gap:clamp(26px,5vw,64px);\n  padding-block:clamp(56px,10vh,112px);\n}\n.member__text{max-width:46ch;flex:1 1 420px}\n.member__act{flex:1 1 320px;max-width:460px}\n@media (max-width:900px){ .member__act{flex-basis:100%;max-width:none} }\n.member h2{\n  font-family:var(--f-display);\n  font-weight:900;font-stretch:118%;\n  font-size:var(--t-l);\n  line-height:.92;letter-spacing:.02em;\n  text-transform:uppercase;\n  color:var(--ember);\n  margin:0 0 .42em;\n  text-shadow:0 0 60px rgb(255 94 20 / .3);\n}\n.member p{margin:0;color:rgb(242 239 232 / .84);max-width:44ch;text-wrap:pretty}\n\n.signup{display:flex;flex-wrap:wrap;gap:10px;align-items:center}\n.signup input{\n  flex:1 1 240px;min-width:0;\n  padding:13px 18px;\n  border-radius:999px;\n  border:1px solid rgb(242 239 232 / .26);\n  background:rgb(5 5 5 / .32);\n  color:var(--bone);\n  font:inherit;font-size:var(--t-small);\n}\n.signup input::placeholder{color:rgb(242 239 232 / .42)}\n.signup input:focus{outline:2px solid var(--ember);outline-offset:2px;border-color:transparent}\n.signup__note{\n  flex:1 1 100%;margin:2px 0 0;\n  font-size:var(--t-meta);letter-spacing:.04em;color:rgb(242 239 232 / .56);\n}\n.signup__note a,.as-link{text-decoration:underline;text-underline-offset:3px}\n.as-link{color:inherit;font:inherit;cursor:pointer}\n.as-link:hover{color:var(--bone)}\n.signup__ok{\n  margin:14px 0 0;font-size:var(--t-small);color:var(--bone);\n  display:none;\n}\n.signup.is-done .signup__ok,.signup.is-error .signup__ok{display:block}\n.signup.is-error .signup__ok{color:var(--ember-hot)}\n.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}\n.signup.is-done .signup__row{display:none}\n.signup__row{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 100%}\n\n/* ==========================================================================\n   PHOTOS, the row under the member band (chosen in the dashboard)\n   Every photo keeps its own shape at one shared height; the row centres when it\n   fits and scrolls sideways (with snap) when it does not.\n   ========================================================================== */\n\n.looks{padding-block:clamp(40px,8vh,96px) 0}\n.looks__row{\n  list-style:none;margin-block:0;\n  display:flex;gap:var(--gutter);\n  overflow-x:auto;overscroll-behavior-x:contain;\n  scroll-snap-type:x mandatory;scroll-padding-inline:var(--margin);\n  scrollbar-width:thin;scrollbar-color:var(--ash-2) transparent;\n  padding-bottom:10px;\n}\n.looks__item{\n  flex:0 0 auto;\n  /* 31vw keeps three typical photos (two portrait, one square) side by side on a desktop */\n  height:clamp(300px,31vw,460px);\n  aspect-ratio:var(--ar,4/5);\n  border-radius:4px;overflow:hidden;\n  background:var(--char);\n  scroll-snap-align:start;\n}\n/* auto margins centre the row when it fits, and never cut off its start when it scrolls */\n.looks__item:first-child{margin-inline-start:auto}\n.looks__item:last-child{margin-inline-end:auto}\n.looks__item img{display:block;width:100%;height:100%;object-fit:cover}\n.looks__row:focus-visible{outline:2px solid var(--ember);outline-offset:4px;border-radius:6px}\n@media (max-aspect-ratio: 1/1){\n  .looks{padding-block:36px 0}\n  .looks__item{height:min(52vh,380px)}\n}\n\n/* ==========================================================================\n   MEMBER FORM FIELDS, on the moss band: label over input, two per row\n   ========================================================================== */\n\n.signup__grid{\n  flex:1 1 100%;\n  display:grid;gap:10px 12px;\n  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));\n}\n.mfield{display:grid;gap:6px;min-width:0}\n.mfield > span{\n  font-size:var(--t-meta);font-weight:700;letter-spacing:.18em;text-transform:uppercase;\n  color:rgb(242 239 232 / .74);\n}\n.mfield > span i{font-style:normal;letter-spacing:.1em;color:var(--ember-hot);opacity:.9}\n.mfield input{\n  width:100%;min-width:0;\n  padding:12px 16px;\n  border-radius:999px;\n  border:1px solid rgb(242 239 232 / .26);\n  background:rgb(5 5 5 / .32);\n  color:var(--bone);\n  font:inherit;font-size:var(--t-small);\n}\n.mfield input::placeholder{color:rgb(242 239 232 / .42)}\n.mfield input:focus{outline:2px solid var(--ember);outline-offset:2px;border-color:transparent}\n/* the date field keeps the system picker legible on a dark ground */\n.mfield input[type=date]::-webkit-calendar-picker-indicator{filter:invert(1);opacity:.6}\n.signup > .pill{margin-top:4px}\n\n/* ==========================================================================\n   SHOP. Cards on the page, everything else (photos, sizes, bag, checkout)\n   happens in the one overlay that also carries the documents.\n   ========================================================================== */\n\n.shop{padding-block:clamp(56px,10vh,112px) 0}\n.shop h2{\n  font-family:var(--f-display);font-weight:900;font-stretch:118%;\n  font-size:var(--t-l);line-height:.92;letter-spacing:.02em;text-transform:uppercase;\n  color:var(--bone);margin:0 0 .3em;\n}\n.shop__lead{margin:0 0 clamp(22px,3vw,38px);color:var(--ash);font-size:var(--t-small);max-width:52ch;text-wrap:pretty}\n.shop__grid{\n  list-style:none;margin:0;padding:0;\n  display:grid;gap:var(--gutter);\n  grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));\n}\n.piece__open{display:grid;gap:10px;width:100%;text-align:left}\n.piece__shot{\n  display:block;border-radius:4px;overflow:hidden;background:var(--char);\n  aspect-ratio:4/5;position:relative;\n}\n.piece__shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out),opacity .4s}\n.piece__open:hover .piece__shot img{transform:scale(1.03)}\n.piece__line{display:flex;align-items:baseline;justify-content:space-between;gap:12px}\n.piece__name{\n  font-family:var(--f-text);font-size:var(--t-small);font-weight:700;font-stretch:84%;\n  letter-spacing:.14em;text-transform:uppercase;color:var(--bone);\n}\n.piece__price{font-size:var(--t-small);color:var(--ember);white-space:nowrap}\n.piece__tag{display:block;font-size:var(--t-meta);letter-spacing:.04em;color:var(--ash);margin-top:-4px}\n.piece.is-sold .piece__shot img{opacity:.42}\n.piece.is-sold .piece__price{color:var(--ash)}\n\n/* the bag button in the top bar: only there once something is in it */\n.bag__btn{\n  position:relative;display:inline-flex;align-items:center;gap:7px;\n  padding:8px 14px 8px 11px;border-radius:999px;\n  border:1px solid var(--line);color:var(--bone);\n  transition:background .3s,color .3s,border-color .3s;\n}\n.bag__btn:hover{background:var(--ember);color:var(--void);border-color:transparent}\n.bag__ico svg{width:17px;height:17px;display:block;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linejoin:round}\n.bag__n{font-size:var(--t-meta);font-weight:700;letter-spacing:.1em;font-variant-numeric:tabular-nums}\n\n/* ---------------------------------------------- inside the overlay: a piece */\n.pan{display:grid;gap:18px}\n.pan__shots{\n  list-style:none;margin:0;padding:0 0 6px;\n  display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;\n  scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--ash-2) transparent;\n}\n.pan__shots li{flex:0 0 auto;width:min(68%,260px);scroll-snap-align:start}\n.pan__shots img{width:100%;height:auto;border-radius:4px;background:var(--char)}\n.pan__price{\n  font-family:var(--f-display);font-weight:900;font-stretch:112%;\n  font-size:clamp(22px,3vw,34px);letter-spacing:.02em;color:var(--ember);margin:0;\n}\n.pan__tag{margin:-10px 0 0;font-size:var(--t-small);color:var(--ash)}\n.pan__text{margin:0;font-size:var(--t-small);line-height:1.68;color:var(--bone-2);white-space:pre-line}\n.pan__label{\n  display:block;font-size:var(--t-meta);font-weight:700;letter-spacing:.22em;\n  text-transform:uppercase;color:var(--ember);margin:0 0 8px;\n}\n.sizes{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}\n.size{\n  padding:10px 16px;border-radius:999px;border:1px solid var(--line);\n  font-size:var(--t-small);letter-spacing:.1em;text-transform:uppercase;color:var(--bone-2);\n  transition:background .25s,color .25s,border-color .25s;\n}\n.size:hover:not(:disabled){border-color:var(--bone-2);color:var(--bone)}\n.size[aria-pressed=true]{background:var(--ember);border-color:transparent;color:var(--void);font-weight:700}\n.size:disabled{opacity:.36;cursor:not-allowed;text-decoration:line-through}\n.size small{display:block;font-size:10px;letter-spacing:.08em;opacity:.7;text-transform:none}\n.pan__act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}\n.pan__note{margin:0;font-size:var(--t-meta);color:var(--ash);flex:1 1 100%}\n.pan__err{margin:0;font-size:var(--t-small);color:var(--ember-hot);min-height:1.2em}\n\n/* ------------------------------------------------- inside the overlay: bag */\n.bagl{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:12px}\n.bagl li{\n  display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;\n  padding-bottom:12px;border-bottom:1px solid var(--line-soft);\n}\n.bagl img{width:56px;height:70px;object-fit:cover;border-radius:3px;background:var(--char)}\n.bagl__name{display:block;font-size:var(--t-small);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bone)}\n.bagl__meta{display:block;font-size:var(--t-meta);color:var(--ash)}\n.bagl__right{display:grid;gap:6px;justify-items:end}\n.bagl__price{font-size:var(--t-small);color:var(--bone);font-variant-numeric:tabular-nums}\n.qty{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px}\n.qty button{width:28px;height:28px;display:grid;place-items:center;color:var(--bone-2);border-radius:50%}\n.qty button:hover{color:var(--ember)}\n.qty span{min-width:18px;text-align:center;font-size:var(--t-small);font-variant-numeric:tabular-nums}\n.drop{font-size:var(--t-meta);letter-spacing:.14em;text-transform:uppercase;color:var(--ash);text-decoration:underline;text-underline-offset:3px}\n.drop:hover{color:var(--ember-hot)}\n.sum{display:grid;gap:7px;margin:0 0 18px}\n.sum div{display:flex;justify-content:space-between;gap:16px;font-size:var(--t-small);color:var(--bone-2)}\n.sum div.is-total{\n  padding-top:9px;border-top:1px solid var(--line);\n  color:var(--bone);font-weight:700;font-size:var(--t-body);\n}\n.sum b{font-variant-numeric:tabular-nums;font-weight:inherit}\n\n/* ------------------------------------------- inside the overlay: a code */\n.code{display:flex;gap:8px;margin:0 0 10px}\n.code input{\n  flex:1 1 auto;min-width:0;padding:12px 16px;border-radius:999px;\n  border:1px solid var(--line);background:var(--char);color:var(--bone);\n  font:inherit;font-size:var(--t-small);letter-spacing:.14em;text-transform:uppercase;\n}\n.code input::placeholder{letter-spacing:.04em;text-transform:none;color:var(--ash)}\n.code input:focus{outline:2px solid var(--ember);outline-offset:2px;border-color:transparent}\n.code__go{\n  flex:0 0 auto;padding:12px 18px;border-radius:999px;border:1px solid var(--line);\n  font-size:var(--t-meta);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-2);\n  transition:background .25s,color .25s,border-color .25s;\n}\n.code__go:hover{background:var(--ember);color:var(--void);border-color:transparent}\n.code__said{margin:-4px 0 12px;font-size:var(--t-meta);letter-spacing:.04em;min-height:1.2em;color:var(--ash)}\n.code__said.is-on{color:#7ddc7d}\n.code__said.is-off{color:var(--ember-hot)}\n\n/* --------------------------------------------- inside the overlay: checkout */\n.co{display:grid;gap:12px}\n.co__row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}\n.co__row--two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}\n.cfield select{\n  width:100%;padding:13px 16px;border-radius:14px;\n  border:1px solid var(--line);background:var(--char);color:var(--bone);\n  font:inherit;font-size:var(--t-small);\n}\n.cfield select:focus{outline:2px solid var(--ember);outline-offset:2px;border-color:transparent}\n.co__ship{\n  display:flex;align-items:center;gap:10px;padding:12px 14px;\n  border:1px solid var(--line);border-radius:14px;font-size:var(--t-small);color:var(--bone-2);\n}\n.co__ship input{accent-color:var(--ember);width:17px;height:17px;flex:0 0 auto}\n.terms{display:flex;gap:10px;align-items:flex-start;font-size:var(--t-meta);color:var(--ash);line-height:1.6}\n.terms input{accent-color:var(--ember);width:17px;height:17px;margin-top:2px;flex:0 0 auto}\n.terms a,.terms button{color:var(--ember);text-decoration:underline;text-underline-offset:3px}\n.co__pay{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:4px}\n.co__safe{margin:0;font-size:var(--t-meta);color:var(--ash)}\n\n/* ==========================================================================\n   EVENTS, photo sets of nights we hosted; every photo downloads full size\n   ========================================================================== */\n\n.events{padding-block:clamp(56px,10vh,112px) 0}\n.events h2{\n  font-family:var(--f-display);font-weight:900;font-stretch:118%;\n  font-size:var(--t-l);line-height:.92;letter-spacing:.02em;text-transform:uppercase;\n  color:var(--bone);margin:0 0 .3em;\n}\n.events__lead{margin:0 0 clamp(22px,3vw,38px);color:var(--ash);font-size:var(--t-small);max-width:52ch;text-wrap:pretty}\n.shots{margin:0 0 clamp(34px,5vw,60px)}\n.shots__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:4px}\n.shots__head h3{\n  font-family:var(--f-text);font-size:var(--t-body);font-weight:700;font-stretch:84%;\n  letter-spacing:.16em;text-transform:uppercase;color:var(--bone);margin:0;\n}\n.shots__when{margin:0;font-size:var(--t-meta);letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}\n.shots__text{margin:8px 0 0;font-size:var(--t-small);color:var(--bone-2);max-width:62ch;text-wrap:pretty}\n.shots__grid{\n  list-style:none;margin:16px 0 0;padding:0;\n  display:grid;gap:10px;\n  grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));\n}\n.shots__item{position:relative;border-radius:4px;overflow:hidden;background:var(--char)}\n.shots__open{display:block;aspect-ratio:1/1}\n.shots__open img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out)}\n.shots__item:hover .shots__open img{transform:scale(1.04)}\n.shots__get{\n  position:absolute;right:8px;bottom:8px;\n  display:inline-flex;align-items:center;gap:6px;\n  padding:7px 12px;border-radius:999px;\n  background:rgb(5 5 5 / .72);border:1px solid rgb(242 239 232 / .22);\n  color:var(--bone);font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;\n  backdrop-filter:blur(6px);\n  transition:background .25s,color .25s,border-color .25s;\n}\n.shots__get:hover{background:var(--ember);color:var(--void);border-color:transparent}\n.shots__get svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}\n/* a touch screen has no hover, so the button simply stays visible there */\n@media (hover:hover){\n  .shots__get{opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s,background .25s,color .25s}\n  .shots__item:hover .shots__get,.shots__get:focus-visible{opacity:1;transform:none}\n}\n\n/* ==========================================================================\n   CONTACT, the messages land in the dashboard and on the team's phones\n   ========================================================================== */\n\n.contact{padding-block:clamp(56px,10vh,112px) clamp(20px,3vh,32px)}\n.contact__inner{display:grid;gap:clamp(24px,4vw,64px)}\n@media (min-width:900px){ .contact__inner{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start} }\n.contact h2{\n  font-family:var(--f-display);font-weight:900;font-stretch:118%;\n  font-size:var(--t-m);line-height:.95;letter-spacing:.02em;text-transform:uppercase;\n  color:var(--bone);margin:0 0 .55em;\n}\n.contact__lead{margin:0;color:var(--bone-2);max-width:36ch;text-wrap:pretty}\n.contact__form{display:grid;gap:14px}\n.contact__row{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}\n.cfield{display:grid;gap:8px}\n.cfield > span{font-size:var(--t-meta);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2)}\n.cfield input,.cfield textarea{\n  width:100%;padding:13px 18px;\n  border:1px solid var(--line);border-radius:999px;\n  background:rgb(242 239 232 / .03);color:var(--bone);\n  font:inherit;font-size:16px;\n}\n.cfield textarea{border-radius:20px;resize:vertical;min-height:150px;line-height:1.55}\n.cfield input:focus,.cfield textarea:focus{outline:2px solid var(--ember);outline-offset:2px;border-color:transparent}\n.contact__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}\n.contact__note{margin:0;font-size:var(--t-meta);letter-spacing:.04em;color:var(--ash)}\n.contact__ok{margin:0;font-size:var(--t-small);color:var(--bone);display:none}\n.contact__form.is-done .contact__ok,.contact__form.is-error .contact__ok{display:block}\n.contact__form.is-error .contact__ok{color:var(--ember-hot)}\n.contact__form.is-done > :not(.contact__ok){display:none}\n@media (max-aspect-ratio: 1/1){ .contact{padding-block:48px 16px} }\n\n/* ==========================================================================\n   SOCIAL ROW + FOOTER\n   ========================================================================== */\n\n.social{\n  display:flex;flex-wrap:wrap;justify-content:center;gap:12px;\n  padding-block:clamp(20px,4vh,44px) clamp(56px,10vh,112px);\n}\n\n.foot{border-top:1px solid var(--line-soft);padding-block:26px 34px}\n.foot__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px clamp(18px,3vw,40px)}\n.foot__inner button,.foot__inner a{\n  font-size:var(--t-meta);font-weight:600;font-stretch:80%;\n  letter-spacing:.2em;text-transform:uppercase;color:var(--ash);\n  transition:color .3s var(--ease-out);\n}\n.foot__inner button:hover,.foot__inner a:hover{color:var(--ember)}\n/* base row: copyright centred, the KRM Krueger icon at the right edge */\n.foot__base{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin-top:18px}\n.foot__krm{justify-self:end;display:grid;place-items:center;width:40px;height:40px;color:var(--ash);transition:color .4s var(--ease-out)}\n.foot__krm:hover,.foot__krm:focus-visible{color:var(--ember)}\n/* the icon is a white-on-transparent PNG used as a mask, so it takes currentColor */\n.foot__krmIco{\n  width:30px;aspect-ratio:784/625;background:currentColor;\n  -webkit-mask:url(assets/krm-icon.png) center/contain no-repeat;\n          mask:url(assets/krm-icon.png) center/contain no-repeat;\n}\n@media (max-width:430px){\n  .foot__base{grid-template-columns:1fr auto}\n  .foot__base > span{display:none}\n  .foot__base .foot__mk{display:block;width:26px;color:var(--ash-2)}\n.foot__legal{text-align:left}\n}\n.foot__legal{flex:1 1 100%;text-align:center;margin:0;font-size:var(--t-meta);letter-spacing:.16em;text-transform:uppercase;color:var(--ash)}\n\n/* ==========================================================================\n   LEGAL SHEET, one overlay reused for every footer document\n   ========================================================================== */\n\n.sheet{\n  position:fixed;inset:0;z-index:120;\n  display:none;\n  padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));\n  place-items:end center;\n}\n.sheet[open],.sheet.is-open{display:grid}\n.sheet__scrim{\n  position:absolute;inset:0;\n  background:rgb(2 2 2 / .78);\n  backdrop-filter:blur(10px);\n}\n.sheet__panel{\n  position:relative;\n  width:min(760px,100%);\n  max-height:min(86svh,900px);\n  display:flex;flex-direction:column;\n  border-radius:20px;\n  border:1px solid var(--line);\n  background:linear-gradient(180deg,#141414,#0a0a0a);\n  box-shadow:0 40px 120px rgb(0 0 0 / .6);\n  overflow:hidden;\n}\n@media (prefers-reduced-motion:no-preference){\n  .sheet.is-open .sheet__panel{animation:sheetUp .55s var(--ease-out) both}\n}\n@keyframes sheetUp{from{transform:translateY(26px);opacity:0}to{transform:none;opacity:1}}\n\n.sheet__head{\n  display:flex;align-items:center;justify-content:space-between;gap:16px;\n  padding:20px 22px;border-bottom:1px solid var(--line-soft);\n  flex:0 0 auto;\n}\n.sheet__head h2{\n  font-family:var(--f-display);font-weight:900;font-stretch:110%;\n  font-size:clamp(17px,2vw,24px);letter-spacing:.02em;text-transform:uppercase;margin:0;\n}\n.sheet__x{\n  flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;\n  border:1px solid var(--line);color:var(--bone-2);\n  transition:background .3s,color .3s,border-color .3s;\n}\n.sheet__x:hover{background:var(--ember);color:var(--void);border-color:transparent}\n.sheet__x svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8}\n\n.sheet__body{padding:22px 22px 30px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}\n.sheet__body h3{\n  font-family:var(--f-text);font-size:var(--t-meta);font-weight:700;font-stretch:80%;\n  letter-spacing:.22em;text-transform:uppercase;color:var(--ember);\n  margin:26px 0 8px;\n}\n.sheet__body h3:first-child{margin-top:0}\n.sheet__body p,.sheet__body li{font-size:var(--t-small);line-height:1.68;color:var(--bone-2);margin:0 0 10px}\n.sheet__body ul{margin:0 0 10px;padding-left:18px}\n.sheet__body a{color:var(--ember);text-decoration:underline;text-underline-offset:3px}\n.sheet__body strong{color:var(--bone)}\n.todo{\n  display:inline-block;padding:1px 7px;border-radius:4px;\n  background:rgb(255 94 20 / .16);color:var(--ember-hot);\n  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;\n}\n\n/* ==========================================================================\n   COOKIE BANNER, refusing is exactly as easy as accepting\n   ========================================================================== */\n\n.cookie{\n  position:fixed;z-index:130;\n  left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));\n  display:none;\n}\n.cookie.is-open{display:block}\n/* the fixed box spans the screen width; only the card catches clicks, so the film's pause\n   button next to it stays usable while the banner is open */\n.cookie{pointer-events:none}\n.cookie__inner{pointer-events:auto}\n.cookie__inner{\n  width:min(560px,100%);margin-inline:auto;\n  border-radius:18px;border:1px solid var(--line);\n  background:linear-gradient(180deg,#151515,#090909);\n  box-shadow:0 26px 80px rgb(0 0 0 / .62);\n  padding:20px 20px 18px;\n}\n@media (prefers-reduced-motion:no-preference){\n  .cookie.is-open .cookie__inner{animation:sheetUp .6s var(--ease-out) both}\n}\n.cookie h2{\n  font-family:var(--f-display);font-weight:900;font-stretch:108%;\n  font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;\n}\n.cookie p{margin:0 0 16px;font-size:var(--t-small);line-height:1.6;color:var(--bone-2)}\n.cookie p a{color:var(--ember);text-decoration:underline;text-underline-offset:3px}\n.cookie__row{display:flex;flex-wrap:wrap;gap:9px}\n.cookie__btn{\n  flex:1 1 150px;\n  padding:11px 16px;border-radius:999px;\n  font-size:var(--t-small);font-weight:700;font-stretch:88%;letter-spacing:.04em;\n  text-align:center;\n  border:1px solid var(--line);\n  color:var(--bone);\n  transition:background .3s,color .3s,border-color .3s,transform .4s var(--ease-out);\n}\n.cookie__btn:hover{transform:translateY(-1px)}\n.cookie__btn--yes{background:var(--ember);color:var(--void);border-color:transparent}\n.cookie__btn--no:hover{background:rgb(242 239 232 / .08)}\n.cookie__more{\n  display:block;width:100%;margin-top:12px;text-align:center;\n  font-size:var(--t-meta);letter-spacing:.18em;text-transform:uppercase;color:var(--ash);\n}\n.cookie__more:hover{color:var(--ember)}\n\n/* ==========================================================================\n   MOTION, opt in per element. data-r=\"up\" | \"text\" | \"media\"\n   ========================================================================== */\n\n@media (prefers-reduced-motion:no-preference){\n  .js :is([data-r],.r-up,.r-text,.r-media){opacity:0;will-change:transform,opacity}\n  .js :is([data-r=\"up\"],.r-up),.js :is([data-r=\"text\"],.r-text){transform:translateY(22px)}\n  .js :is([data-r=\"media\"],.r-media){transform:translateY(30px) scale(.985)}\n  .js :is([data-r],.r-up,.r-text,.r-media).is-in{\n    opacity:1;transform:none;\n    transition:opacity .9s var(--ease-out), transform 1.05s var(--ease-out);\n    transition-delay:var(--d,0ms);\n  }\n  /* the hero lockup comes in on load, not on scroll */\n  .js [data-h]{opacity:0;transform:translateY(26px)}\n  .js .ready [data-h]{\n    opacity:1;transform:none;\n    transition:opacity 1.1s var(--ease-out), transform 1.2s var(--ease-out);\n    transition-delay:var(--d,0ms);\n  }\n}\n@media (prefers-reduced-motion:reduce){\n  html{scroll-behavior:auto}\n  :is([data-r],.r-up,.r-text,.r-media),[data-h]{opacity:1;transform:none}\n}\n\n/* ---------- small screens ---------- */\n\n@media (max-width:640px){\n  .member__inner{padding-block:clamp(48px,9vh,84px)}\n}\n\n/* the reveals' delays (the old style=\"--d:...\" on each element) */\n\n.d-60{--d:60ms}\n.d-80{--d:80ms}\n.d-120{--d:120ms}\n.d-140{--d:140ms}\n.d-220{--d:220ms}\n.d-320{--d:320ms}\n\n/* ============================================================\n   CANVAS: where the page Canvas makes differs from the hand-written one\n   (the stylesheet above is the old one, with .page as Canvas' main and reveals also as classes)\n   ============================================================ */\n\n/* the site's own HTML (the film, the forms, the buttons the script runs) takes no box of its own, so it sits in the\n   page exactly as it did, in Canvas' editor too (a still picture of itself there, chosen by the room it takes) */\n.cv-code:not([data-ph]) { display: contents; }\n/* the places the server fills from the dashboard (photos, shop, events) take no box of their own either */\n.slot { display: contents; }\n\n/* ---- the documents (privacy, cookies, terms, sale, shipping, returns, FAQ) ----\n   Each is a section of the page, written in Canvas. The script shows a copy in the sheet, so on the site the sections\n   stay hidden; without the script, and in Canvas' editor, they read as a page of their own. */\nhtml.js .doc { display: none; }\n.doc { max-width: 760px; margin-inline: auto; padding: 44px var(--margin) 12px; }\n.doc + .doc { border-top: 1px solid var(--line-soft); }\n.doc__title {\n  font-family: var(--f-display); font-weight: 900; font-stretch: 110%;\n  font-size: clamp(17px, 2vw, 24px); letter-spacing: .02em; text-transform: uppercase; margin: 0 0 18px;\n}\n.doc h3 {\n  font-family: var(--f-text); font-size: var(--t-meta); font-weight: 700; font-stretch: 80%;\n  letter-spacing: .22em; text-transform: uppercase; color: var(--ember); margin: 26px 0 8px;\n}\n.doc p, .doc li { font-size: var(--t-small); line-height: 1.68; color: var(--bone-2); margin: 0 0 10px; }\n.doc ul { margin: 0 0 10px; padding-left: 18px; }\n.doc a { color: var(--ember); text-decoration: underline; text-underline-offset: 3px; }\n.doc strong { color: var(--bone); }\n/* a link from one document to another reads as the old in-text buttons did */\n:is(.sheet__body, .doc) a[href^=\"#n_doc-\"] { color: inherit; }\n:is(.sheet__body, .doc) a[href^=\"#n_doc-\"]:hover { color: var(--bone); }\n/* what still has to be filled in (FILL IN: ...) is written bold and italic in Canvas, and marked as before */\n:is(.sheet__body, .doc) strong > em {\n  display: inline-block; padding: 1px 7px; border-radius: 4px;\n  background: rgb(255 94 20 / .16); color: var(--ember-hot);\n  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; font-style: normal; font-weight: 400;\n}\n/* a word written as code (sloca_consent) is underlined in Canvas, and set in the code font as before */\n:is(.sheet__body, .doc) u { text-decoration: none; font-family: monospace; }\n"
+        },
+        {
+          "id": "cf_lm973nkflz",
+          "name": "site.js",
+          "text": "/* ============================================================\n   The House of Slocabaia: the page's own script (from the hand-written index.html), on the page Canvas publishes.\n   The header, the sections and the documents are Canvas' elements; the film, the forms, the bag and what the server\n   writes from the dashboard (photos, shop, events) are the site's own HTML, as before.\n   ============================================================ */\n(() => {\n  'use strict';\n\n  const $  = (s, r = document) => r.querySelector(s);\n  const $$ = (s, r = document) => [...r.querySelectorAll(s)];\n  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;\n\n  /* ------------------------------------------------------------------\n     1. HERO WORDMARK, split into letters so it can roll in line by line\n     ------------------------------------------------------------------ */\n  const word = $('#heroword');\n  if (word) {\n    const text = word.textContent.trim();\n    word.textContent = '';\n    [...text].forEach((ch, i) => {\n      const clip = document.createElement('span');\n      clip.className = 'ltr';\n      const inner = document.createElement('span');\n      inner.textContent = ch;\n      inner.style.setProperty('--d', (180 + i * 52) + 'ms');\n      clip.appendChild(inner);\n      word.appendChild(clip);\n    });\n  }\n  const go = () => requestAnimationFrame(() => document.body.classList.add('ready'));\n  if (document.fonts && document.fonts.ready) {\n    let fired = false;\n    const once = () => { if (!fired) { fired = true; go(); } };\n    document.fonts.ready.then(once);\n    setTimeout(once, 1200);\n  } else { go(); }\n\n  /* ------------------------------------------------------------------\n     2. FILM GRAIN, redrawn at roughly 12fps for a filmic cadence\n     ------------------------------------------------------------------ */\n  const gc = $('#grain');\n  if (gc) {\n    const ctx = gc.getContext('2d', { alpha: true });\n    let img = null;\n    const size = () => {\n      gc.width  = Math.max(1, Math.ceil(innerWidth  / 2));\n      gc.height = Math.max(1, Math.ceil(innerHeight / 2));\n      gc.style.width = innerWidth + 'px';\n      gc.style.height = innerHeight + 'px';\n      gc.style.imageRendering = 'pixelated';\n      img = ctx.createImageData(gc.width, gc.height);\n    };\n    const draw = () => {\n      if (!img) return;\n      const d = img.data;\n      for (let i = 0; i < d.length; i += 4) {\n        const v = (Math.random() * 255) | 0;\n        d[i] = d[i + 1] = d[i + 2] = v;\n        d[i + 3] = 24;\n      }\n      ctx.putImageData(img, 0, 0);\n    };\n    size(); draw();\n    addEventListener('resize', () => { size(); draw(); }, { passive: true });\n    if (!REDUCED) setInterval(draw, 83);\n  }\n\n  /* ------------------------------------------------------------------\n     3. AMBIENT GLOW, three slow blobs drifting behind the page\n     ------------------------------------------------------------------ */\n  const ac = $('#ambient');\n  if (ac && !REDUCED) {\n    const ctx = ac.getContext('2d');\n    let w = 0, h = 0, dpr = 1;\n    const blobs = [\n      { x: .22, y: .18, r: .52, c: [255, 94, 20], a: .17, sx: .00007, sy: .00005 },\n      { x: .82, y: .52, r: .46, c: [26, 84, 22], a: .20, sx: .00005, sy: .00009 },\n      { x: .48, y: .88, r: .58, c: [255, 94, 20], a: .10, sx: .00009, sy: .00004 }\n    ];\n    const size = () => {\n      dpr = Math.min(devicePixelRatio || 1, 1.5);\n      w = ac.width = innerWidth * dpr;\n      h = ac.height = innerHeight * dpr;\n      ac.style.width = innerWidth + 'px';\n      ac.style.height = innerHeight + 'px';\n    };\n    size();\n    addEventListener('resize', size, { passive: true });\n\n    const tick = (t) => {\n      ctx.clearRect(0, 0, w, h);\n      ctx.globalCompositeOperation = 'lighter';\n      for (const b of blobs) {\n        const cx = (b.x + Math.sin(t * b.sx) * .085) * w;\n        const cy = (b.y + Math.cos(t * b.sy) * .07) * h;\n        const rr = b.r * Math.max(w, h) * .62;\n        const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr);\n        g.addColorStop(0, `rgba(${b.c[0]},${b.c[1]},${b.c[2]},${b.a})`);\n        g.addColorStop(1, `rgba(${b.c[0]},${b.c[1]},${b.c[2]},0)`);\n        ctx.fillStyle = g;\n        ctx.beginPath();\n        ctx.arc(cx, cy, rr, 0, Math.PI * 2);\n        ctx.fill();\n      }\n      requestAnimationFrame(tick);\n    };\n    requestAnimationFrame(tick);\n  }\n\n  /* ------------------------------------------------------------------\n     4. SCROLL REVEALS\n     ------------------------------------------------------------------ */\n  const targets = $$('[data-r],.r-up,.r-text,.r-media');\n  if (targets.length) {\n    if (REDUCED || !('IntersectionObserver' in window)) {\n      targets.forEach(el => el.classList.add('is-in'));\n    } else {\n      const io = new IntersectionObserver((entries) => {\n        for (const e of entries) {\n          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }\n        }\n      }, { rootMargin: '0px 0px -12% 0px', threshold: .1 });\n      targets.forEach(el => io.observe(el));\n      /* safety net: nothing on this page may stay invisible because an\n         observer never fired (bfcache restore, a browser that scrolls\n         before paint, a screenshot taken mid load). */\n      setTimeout(() => targets.forEach(el => el.classList.add('is-in')), 3000);\n    }\n  }\n\n  /* ------------------------------------------------------------------\n     5. NAV STATE, PROGRESS HAIRLINE AND THE HERO DOLLY\n     ------------------------------------------------------------------ */\n  const nav = $('#n_nav'), bar = $('.nav__bar'), hero = $('.hero'), bed = $('.hero__bed');\n  let ticking = false;\n\n  const onScroll = () => {\n    const y = scrollY;\n    nav.classList.toggle('is-stuck', y > 40);\n\n    const doc = document.documentElement;\n    const max = doc.scrollHeight - innerHeight;\n    if (bar) bar.style.width = (max > 0 ? Math.min(y / max, 1) * 100 : 0) + '%';\n\n    if (hero && !REDUCED) {\n      const hh = hero.offsetHeight || 1;\n      const p = Math.min(y / hh, 1);\n      if (bed) bed.style.transform = `scale(${1 + p * .07})`;\n      if (word) word.style.setProperty('--track', (-.012 + p * .12) + 'em');\n      const stage = $('.hero__stage');\n      if (stage) stage.style.opacity = String(1 - p * 1.15);\n    }\n    ticking = false;\n  };\n  addEventListener('scroll', () => {\n    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }\n  }, { passive: true });\n  onScroll();\n\n  /* ------------------------------------------------------------------\n     6. HERO VIDEO, quietly hide the element if the file is not there yet\n     ------------------------------------------------------------------ */\n  const vid = $('#herovid');\n  const pauseBtn = $('#heropause');\n  if (vid) {\n    /* the still people get when the film cannot play; picked in the dashboard\n       (5.07s is the SB crest of the original film) */\n    const STILL = Math.max(0, Number(vid.dataset.still) || 0);\n    let blocked = false;\n    let userPaused = false;\n    const showStill = () => {\n      blocked = true;\n      vid.pause();\n      const seek = () => { try { vid.currentTime = STILL; } catch { /* not seekable yet */ } };\n      if (vid.readyState >= 1) seek(); else vid.addEventListener('loadedmetadata', seek, { once: true });\n    };\n    /* Only a real failure hides the film. A <source> skipped because its media query does\n       not match also fires 'error', so a capture listener on the video hid it on every\n       desktop. Listen on the element itself and on the last source instead. */\n    const fail = () => {\n      blocked = true;\n      vid.pause();\n      vid.style.display = 'none';\n      if (pauseBtn) pauseBtn.hidden = true;\n    };\n    vid.addEventListener('error', fail);\n    const lastSource = vid.querySelector('source:last-of-type');\n    if (lastSource) lastSource.addEventListener('error', fail);\n    /* A refusal by the browser (e.g. iOS Low Power Mode) shows the still, and the film then\n       starts on the visitor's first tap, click or key instead of waiting for the play button.\n       An AbortError only means a pause() interrupted a pending start, which must not freeze\n       the film for good. */\n    const GESTURES = ['pointerup', 'touchend', 'click', 'keydown'];\n    let armed = false;\n    const startOnFirstGesture = () => {\n      if (armed) return;\n      armed = true;\n      const go = () => {\n        GESTURES.forEach((t) => removeEventListener(t, go, true));\n        armed = false;\n        if (!userPaused) { blocked = false; start(); }\n      };\n      GESTURES.forEach((t) => addEventListener(t, go, { capture: true, passive: true }));\n    };\n    const start = () => {\n      const p = vid.play();\n      if (p && p.catch) {\n        p.catch((err) => {\n          if (err && err.name === 'NotAllowedError') { showStill(); startOnFirstGesture(); }\n        });\n      }\n    };\n    /* The pause button mirrors the film's real state, so it also reads \"play\" when the\n       browser refused autoplay: one tap starts it. */\n    if (pauseBtn) {\n      const mark = () => {\n        pauseBtn.classList.toggle('is-paused', vid.paused);\n        pauseBtn.setAttribute('aria-label', vid.paused ? 'Play the film' : 'Pause the film');\n      };\n      vid.addEventListener('play', mark);\n      vid.addEventListener('pause', mark);\n      pauseBtn.addEventListener('click', () => {\n        if (vid.paused) { userPaused = false; blocked = false; start(); }\n        else { userPaused = true; vid.pause(); }\n      });\n      mark();\n      pauseBtn.hidden = false;\n    }\n    /* The film plays straight away for everyone, reduced-motion settings included (the owner's\n       choice, 2026-09-13); the pause button bottom right is the way to stop it. */\n    start();\n    /* stop decoding the loop while people read further down; a film the visitor paused\n       stays paused when they scroll back */\n    if ('IntersectionObserver' in window) {\n      new IntersectionObserver(([e]) => {\n        if (blocked || userPaused) return;\n        if (e.isIntersecting) start();\n        else vid.pause();\n      }, { threshold: 0.05 }).observe(hero);\n    }\n  }\n\n  /* ------------------------------------------------------------------\n     CONTACT FORM, saved on the server; the dashboard notifies the team\n     ------------------------------------------------------------------ */\n  const cform = document.getElementById('contactform');\n  if (cform) {\n    const out = cform.querySelector('.contact__ok');\n    const tell = (msg, kind) => {\n      cform.classList.remove('is-done', 'is-error');\n      if (kind) cform.classList.add(kind);\n      out.textContent = msg;\n    };\n    cform.addEventListener('submit', async (e) => {\n      e.preventDefault();\n      const f = cform.elements;\n      const name = f.name.value.trim();\n      const email = f.email.value.trim();\n      const message = f.message.value.trim();\n      if (!name || !email || !message) { tell('Fill in your name, email and message.', 'is-error'); return; }\n      if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(email)) { tell('That email address does not look right.', 'is-error'); f.email.focus(); return; }\n      const btn = cform.querySelector('button[type=submit]');\n      btn.disabled = true;\n      try {\n        const res = await fetch('/api/contact', {\n          method: 'POST',\n          headers: { 'Content-Type': 'application/json' },\n          body: JSON.stringify({ name, email, message, website: f.website.value }),\n        });\n        const d = await res.json().catch(() => ({}));\n        if (!res.ok) throw new Error(d.error || 'Sending failed. Try again, or email slocabaia@gmail.com.');\n        tell(`Thank you, ${name.split(' ')[0]}. Your message is in and we answer by email.`, 'is-done');\n      } catch (err) {\n        tell(err.message || 'Sending failed. Try again, or email slocabaia@gmail.com.', 'is-error');\n      } finally {\n        btn.disabled = false;\n      }\n    });\n  }\n\n  const legal = $('.foot__legal');\n  if (legal) {\n    const walk = document.createTreeWalker(legal, NodeFilter.SHOW_TEXT);\n    for (let t = walk.nextNode(); t; t = walk.nextNode()) t.nodeValue = t.nodeValue.replace(/\\b20\\d\\d\\b/, String(new Date().getFullYear()));\n  }\n\n  /* ------------------------------------------------------------------\n     7. LEGAL DOCUMENTS\n     Everything marked FILL IN still needs the real company details.\n     ------------------------------------------------------------------ */\n  /* The documents are sections of the page, written in Canvas (Document: ...). On the site they are hidden; the\n     sheet shows a copy of the one asked for: its title, then everything under it. */\n  const docOf = (key) => {\n    const sec = document.getElementById('n_doc-' + key);\n    if (!sec) return null;\n    const head = sec.querySelector('.doc__title');\n    return {\n      title: head ? head.textContent.trim() : '',\n      html: [...sec.children].filter((el) => el !== head).map((el) => el.outerHTML).join('')\n    };\n  };\n\n  /* ------------------------------------------------------------------\n     8. SHEET, one overlay reused for every document\n     ------------------------------------------------------------------ */\n  const sheet = $('#sheet'), sheetBody = $('#sheet-body'), sheetTitle = $('#sheet-title');\n  let lastFocus = null;\n\n  /* while a document is open the page behind it is inert, and the cookie banner (which sits\n     over the bottom of the screen) steps aside until the document closes */\n  const behind = () => [$('#n_nav'), $('.cv-main'), $('footer.foot')].filter(Boolean);\n  let bannerWasOpen = false;\n  /* the shop walks through several screens in this same overlay, so opening it again\n     while it is already open only swaps the contents */\n  const showSheet = (title, html) => {\n    const already = !sheet.hidden;\n    if (!already) lastFocus = document.activeElement;\n    sheetTitle.textContent = title;\n    sheetBody.innerHTML = html;\n    if (!already) {\n      const bn = $('#cookie');\n      bannerWasOpen = bannerWasOpen || !!(bn && bn.classList.contains('is-open'));\n      if (bn) bn.classList.remove('is-open');\n      behind().forEach((el) => { el.inert = true; });\n      sheet.hidden = false;\n      sheet.classList.add('is-open');\n      document.body.style.overflow = 'hidden';\n    }\n    sheetBody.scrollTop = 0;\n    sheetBody.focus();\n    const reset = $('#ck-reset', sheetBody);\n    if (reset) reset.addEventListener('click', () => { closeSheet(); askCookies(); });\n  };\n\n  const openSheet = (key) => {\n    const doc = docOf(key);\n    if (doc) showSheet(doc.title, doc.html);\n  };\n\n  const closeSheet = () => {\n    sheet.classList.remove('is-open');\n    sheet.hidden = true;\n    document.body.style.overflow = '';\n    behind().forEach((el) => { el.inert = false; });\n    const reopen = bannerWasOpen && !readConsent();\n    bannerWasOpen = false;\n    if (reopen) askCookies();\n    if (lastFocus && lastFocus.isConnected) lastFocus.focus();\n  };\n\n  document.addEventListener('click', (e) => {\n    const opener = e.target.closest('[data-sheet]');\n    if (opener) { e.preventDefault(); openSheet(opener.dataset.sheet); return; }\n    const toDoc = e.target.closest('a[href^=\"#n_doc-\"]');\n    if (toDoc) { e.preventDefault(); openSheet(toDoc.getAttribute('href').slice(7)); return; }\n    if (e.target.closest('[data-close]')) { closeSheet(); }\n  });\n\n  document.addEventListener('keydown', (e) => {\n    if (e.key !== 'Escape' || sheet.hidden) return;\n    closeSheet();\n  });\n\n  /* keep the tab ring inside the open sheet */\n  sheet.addEventListener('keydown', (e) => {\n    if (e.key !== 'Tab') return;\n    const f = $$('a[href], button, input, [tabindex]:not([tabindex=\"-1\"])', sheet)\n      .filter(el => el.offsetParent !== null);\n    if (!f.length) return;\n    /* focus can also sit on the scroll body itself (index -1), which must wrap too */\n    const i = f.indexOf(document.activeElement);\n    if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }\n    else if (!e.shiftKey && (i === -1 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); }\n  });\n\n  /* ------------------------------------------------------------------\n     9. COOKIE CONSENT\n     Nothing is loaded before a yes. A no is remembered just as long.\n     ------------------------------------------------------------------ */\n  const KEY = 'sloca_consent';\n  const banner = $('#cookie');\n\n  const readConsent = () => {\n    try { return JSON.parse(localStorage.getItem(KEY) || 'null'); }\n    catch { return null; }\n  };\n  const writeConsent = (analytics) => {\n    try {\n      localStorage.setItem(KEY, JSON.stringify({ analytics, at: new Date().toISOString(), v: 1 }));\n    } catch { /* private mode, we simply ask again next time */ }\n  };\n\n  const loadAnalytics = () => {\n    if (window.__slocaAnalytics) return;\n    window.__slocaAnalytics = true;\n    /* FILL IN: drop your analytics snippet here. It is only ever reached\n       after an explicit yes, which is what keeps this page compliant. */\n  };\n\n  /* never on top of an open document: remember the wish and show it once that closes */\n  const askCookies = () => {\n    if (!sheet.hidden) { bannerWasOpen = true; return; }\n    banner.classList.add('is-open');\n  };\n  const settle = (analytics) => {\n    writeConsent(analytics);\n    banner.classList.remove('is-open');\n    if (analytics) loadAnalytics();\n  };\n\n  $('#ck-yes').addEventListener('click', () => settle(true));\n  $('#ck-no').addEventListener('click', () => settle(false));\n\n  const saved = readConsent();\n  if (!saved) setTimeout(askCookies, 900);\n  else if (saved.analytics) loadAnalytics();\n\n  /* ------------------------------------------------------------------\n     10. SHARE\n     ------------------------------------------------------------------ */\n  const share = $('#share');\n  if (share) {\n    const label = share.childNodes[0];\n    share.addEventListener('click', async () => {\n      const data = {\n        title: 'The House of Slocabaia',\n        text: 'A house of creativity, culture and community.',\n        url: location.href\n      };\n      try {\n        if (navigator.share) { await navigator.share(data); return; }\n        await navigator.clipboard.writeText(location.href);\n        label.textContent = 'Link copied ';\n        setTimeout(() => { label.textContent = 'Share '; }, 2200);\n      } catch { /* the person cancelled, nothing to do */ }\n    });\n  }\n\n  /* ------------------------------------------------------------------\n     11. SIGN UP\n     No endpoint is wired yet, so the form refuses to pretend it worked.\n     Point ACTION at your mailing list provider to go live.\n     ------------------------------------------------------------------ */\n  /* Members are stored by this site's own server (server/index.js) with a double opt-in:\n     an address only becomes active after the link in the confirmation email is clicked. */\n  const ACTION = '/api/subscribe';\n  const form = $('#signup');\n  if (form) {\n    const ok = $('.signup__ok', form);\n    const btn = $('button[type=submit]', form);\n    const say = (msg, kind) => {\n      ok.textContent = msg;\n      form.classList.toggle('is-done', kind === 'done');\n      form.classList.toggle('is-error', kind === 'error');\n      /* when the row with the button disappears, the answer takes the focus */\n      if (kind === 'done') { ok.tabIndex = -1; ok.focus({ preventScroll: true }); }\n    };\n    form.addEventListener('submit', async (e) => {\n      e.preventDefault();\n      const name = $('#mname');\n      const input = $('#email');\n      if (!name.value.trim()) { say('Tell us your name.', 'error'); name.focus(); return; }\n      if (!input.value || !input.checkValidity()) { say('That email address does not look right.', 'error'); input.focus(); return; }\n      btn.disabled = true;\n      try {\n        const res = await fetch(ACTION, {\n          method: 'POST',\n          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },\n          body: JSON.stringify({\n            email: input.value,\n            name: name.value,\n            phone: $('#mphone', form).value,\n            city: $('#mcity', form).value,\n            country: $('#mcountry', form).value,\n            birthday: $('#mbirthday', form).value,\n            company: $('#company', form).value,\n          })\n        });\n        const data = await res.json().catch(() => ({}));\n        if (!res.ok) throw new Error(data.error || '');\n        say('Almost in. We sent you an email: tap the link in it to confirm your membership.', 'done');\n      } catch (err) {\n        say((err && err.message) || 'That did not go through. Try again, or email slocabaia@gmail.com.', 'error');\n      } finally {\n        btn.disabled = false;\n      }\n    });\n    /* coming back from the confirmation email */\n    const state = new URLSearchParams(location.search).get('member');\n    if (state === 'confirmed') say('You are in. Welcome to The House of Slocabaia.', 'done');\n    else if (state === 'invalid') say('That link is no longer valid. Sign up again and we send a fresh one.', 'error');\n    if (state) history.replaceState(null, '', location.pathname + location.hash);\n  }\n\n  /* ------------------------------------------------------------------\n     12. SHOP\n     The products are written into the page by the server (server/shop.js).\n     The bag lives in this tab only, and the overlay walks from a piece to the\n     bag to the address. The server works out every price again before it asks\n     for money, so nothing here can change what an order costs.\n     ------------------------------------------------------------------ */\n  const SHOP = (() => {\n    const tag = $('#shop-data');\n    if (!tag) return null;\n    try { return JSON.parse(tag.textContent || 'null'); } catch { return null; }\n  })();\n\n  if (SHOP) {\n    const BAGKEY = 'sloca_bag';\n    const esc = (v) => String(v == null ? '' : v).replace(/[&<>\"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' })[c]);\n    const money = (c) => ((Number(c) || 0) / 100).toLocaleString('nl-NL', { style: 'currency', currency: 'EUR' });\n    const pieceOf = (id) => SHOP.products.find((p) => String(p.id) === String(id));\n    const sizeOf = (p, key) => (p ? p.variants.find((v) => v.key === key) : null);\n    const bagBtn = $('#bagbtn');\n    const bagN = $('#bagn');\n\n    const readBag = () => {\n      try { const v = JSON.parse(sessionStorage.getItem(BAGKEY) || '[]'); return Array.isArray(v) ? v : []; }\n      catch { return []; }\n    };\n    const writeBag = (b) => {\n      try { sessionStorage.setItem(BAGKEY, JSON.stringify(b)); } catch { /* private mode: the bag lasts this screen */ }\n      paintBag();\n    };\n    /* a line survives only while its piece and its size are still for sale */\n    const lines = () => readBag().map((l) => {\n      const p = pieceOf(l.id);\n      const v = sizeOf(p, l.variant);\n      if (!p || !v || p.soldout) return null;\n      const qty = Math.max(1, Math.min(Number(v.stock) || 0, Number(l.qty) || 1));\n      return qty ? { p, v, qty, cents: p.price * qty } : null;\n    }).filter(Boolean);\n\n    const count = () => lines().reduce((n, l) => n + l.qty, 0);\n    function paintBag() {\n      const n = count();\n      if (bagBtn) {\n        bagBtn.hidden = n === 0;\n        bagN.textContent = String(n);\n        bagBtn.setAttribute('aria-label', n === 1 ? 'Open your bag, 1 piece' : `Open your bag, ${n} pieces`);\n      }\n    }\n\n    /* the same zones the server uses, so the total on screen matches the bill */\n    const shipFor = (country, subtotal, pickup) => {\n      if (pickup && SHOP.pickup && SHOP.pickup.enabled) return { cents: SHOP.pickup.cents, label: SHOP.pickup.label };\n      const zone = (SHOP.zones || []).find((z) => (z.countries || []).includes(String(country).toUpperCase()));\n      if (!zone) return null;\n      if (SHOP.freeFrom && subtotal >= SHOP.freeFrom) return { cents: 0, label: `${zone.label}, free over ${money(SHOP.freeFrom)}` };\n      return { cents: zone.cents, label: zone.label };\n    };\n\n    const arrow = '<span class=\"pill__dot\" aria-hidden=\"true\"><svg viewBox=\"0 0 12 12\"><path d=\"M1.5 6h9M7 2.5 10.5 6 7 9.5\"/></svg></span>';\n\n    /* ------------------------------------------------------------ a piece */\n    let pick = null; // { id, variant, qty } while a piece is open\n    let deal = null; // what the server said the typed code is worth\n    let askCodeNow = null; // set by the bag, so the Use button can reach it\n\n    function piecePanel(id) {\n      const p = pieceOf(id);\n      if (!p) return;\n      const keep = pick && String(pick.id) === String(p.id) ? pick.variant : null;\n      const first = p.variants.find((v) => v.stock > 0);\n      pick = { id: p.id, variant: keep || (first ? first.key : null), qty: 1 };\n      const shots = p.images.map((img, i) => {\n        const src = img.thumb || img.src;\n        const set = img.thumb ? ` srcset=\"${esc(img.thumb)} ${Math.trunc(img.tw) || 800}w, ${esc(img.src)} ${Math.trunc(img.w) || 1200}w\" sizes=\"260px\"` : '';\n        return `<li><img src=\"${esc(src)}\"${set} alt=\"${esc(img.alt || p.name)} ${i + 1}\" loading=\"lazy\" decoding=\"async\"></li>`;\n      }).join('');\n      const sizes = p.variants.map((v) => {\n        const out = v.stock <= 0;\n        const low = !out && v.stock <= 2 ? `<small>${v.stock} left</small>` : '';\n        return `<li><button class=\"size\" type=\"button\" data-act=\"size\" data-key=\"${esc(v.key)}\"\n          aria-pressed=\"${pick.variant === v.key}\"${out ? ' disabled' : ''}>${esc(v.label)}${low}</button></li>`;\n      }).join('');\n      const buy = SHOP.open && !p.soldout;\n      showSheet(p.name, `\n        <div class=\"pan\">\n          ${p.images.length ? `<ul class=\"pan__shots\" role=\"list\">${shots}</ul>` : ''}\n          <p class=\"pan__price\">${p.soldout ? 'Sold out' : esc(p.priceText)}</p>\n          ${p.tagline ? `<p class=\"pan__tag\">${esc(p.tagline)}</p>` : ''}\n          ${p.body ? `<p class=\"pan__text\">${esc(p.body)}</p>` : ''}\n          ${p.variants.length ? `<div><span class=\"pan__label\">Size</span><ul class=\"sizes\" role=\"list\">${sizes}</ul></div>` : ''}\n          ${buy ? `<div class=\"pan__act\">\n            <button class=\"pill\" type=\"button\" data-act=\"add\">Add to bag${arrow}</button>\n            ${count() ? '<button class=\"drop\" type=\"button\" data-act=\"bag\">View bag</button>' : ''}\n            <p class=\"pan__note\">${esc(SHOP.vatNote)} ${esc(SHOP.leadTime)}</p>\n          </div>` : `<p class=\"pan__note\">${p.soldout ? 'This piece is gone. New drops go out to members first.' : 'The shop is not taking orders right now. Send us a message and we will let you know.'}</p>`}\n          <p class=\"pan__err\" role=\"status\"></p>\n        </div>`);\n    }\n\n    /* --------------------------------------------------- the bag + address */\n    function bagPanel() {\n      const ls = lines();\n      if (!ls.length) {\n        askCodeNow = null;\n        showSheet('Your bag', '<div class=\"pan\"><p class=\"pan__text\">Your bag is empty.</p><div class=\"pan__act\"><button class=\"pill\" type=\"button\" data-close>Back to the shop' + arrow + '</button></div></div>');\n        return;\n      }\n      const subtotal = ls.reduce((n, l) => n + l.cents, 0);\n      const rows = ls.map((l) => {\n        const img = l.p.images[0];\n        return `<li>\n          ${img ? `<img src=\"${esc(img.thumb || img.src)}\" alt=\"\" loading=\"lazy\">` : '<span></span>'}\n          <span>\n            <span class=\"bagl__name\">${esc(l.p.name)}</span>\n            <span class=\"bagl__meta\">Size ${esc(l.v.label)} &middot; ${esc(l.p.priceText)}</span>\n          </span>\n          <span class=\"bagl__right\">\n            <span class=\"bagl__price\">${money(l.cents)}</span>\n            <span class=\"qty\">\n              <button type=\"button\" data-act=\"less\" data-id=\"${l.p.id}\" data-key=\"${esc(l.v.key)}\" aria-label=\"One less ${esc(l.p.name)}\">&minus;</button>\n              <span>${l.qty}</span>\n              <button type=\"button\" data-act=\"more\" data-id=\"${l.p.id}\" data-key=\"${esc(l.v.key)}\" aria-label=\"One more ${esc(l.p.name)}\"${l.qty >= l.v.stock ? ' disabled' : ''}>+</button>\n            </span>\n            <button class=\"drop\" type=\"button\" data-act=\"drop\" data-id=\"${l.p.id}\" data-key=\"${esc(l.v.key)}\">Remove</button>\n          </span>\n        </li>`;\n      }).join('');\n      const countries = (SHOP.countries || []).map((c) => `<option value=\"${esc(c.code)}\"${c.code === 'NL' ? ' selected' : ''}>${esc(c.name)}</option>`).join('');\n      const pickup = SHOP.pickup && SHOP.pickup.enabled\n        ? `<label class=\"co__ship\"><input type=\"checkbox\" name=\"pickup\"><span>${esc(SHOP.pickup.label)} &middot; ${SHOP.pickup.cents ? money(SHOP.pickup.cents) : 'free'}</span></label>`\n        : '';\n      showSheet('Your bag', `\n        <ul class=\"bagl\" role=\"list\">${rows}</ul>\n        <div class=\"code\" id=\"code\">\n          <label class=\"skip\" for=\"code-in\">Discount code</label>\n          <input id=\"code-in\" type=\"text\" inputmode=\"latin\" autocapitalize=\"characters\" autocomplete=\"off\"\n                 maxlength=\"24\" placeholder=\"Discount code\">\n          <button class=\"code__go\" type=\"button\" data-act=\"code\">Use</button>\n        </div>\n        <p class=\"code__said\" id=\"code-said\" role=\"status\"></p>\n        <div class=\"sum\" id=\"sum\"></div>\n        <form class=\"co\" id=\"co\" novalidate>\n          <div class=\"co__row co__row--two\">\n            <label class=\"cfield\"><span>Name</span><input name=\"name\" autocomplete=\"name\" maxlength=\"120\" required></label>\n            <label class=\"cfield\"><span>Email</span><input name=\"email\" type=\"email\" inputmode=\"email\" autocomplete=\"email\" maxlength=\"254\" required></label>\n          </div>\n          <div class=\"co__row co__row--two\">\n            <label class=\"cfield\"><span>Phone</span><input name=\"phone\" type=\"tel\" inputmode=\"tel\" autocomplete=\"tel\" maxlength=\"40\"></label>\n            <label class=\"cfield\"><span>Country</span><select name=\"country\" autocomplete=\"country\">${countries}</select></label>\n          </div>\n          ${pickup}\n          <label class=\"cfield\"><span>Street and number</span><input name=\"street\" autocomplete=\"street-address\" maxlength=\"120\" required></label>\n          <div class=\"co__row co__row--two\">\n            <label class=\"cfield\"><span>Postcode</span><input name=\"postcode\" autocomplete=\"postal-code\" maxlength=\"20\" required></label>\n            <label class=\"cfield\"><span>City</span><input name=\"city\" autocomplete=\"address-level2\" maxlength=\"80\" required></label>\n          </div>\n          <label class=\"cfield\"><span>Note for us (optional)</span><textarea name=\"note\" rows=\"2\" maxlength=\"500\"></textarea></label>\n          <label class=\"terms\">\n            <input type=\"checkbox\" name=\"terms\" required>\n            <span>I have read the <button type=\"button\" class=\"as-link\" data-sheet=\"sale\">terms of sale</button>,\n            the <button type=\"button\" class=\"as-link\" data-sheet=\"shipping\">shipping terms</button> and the\n            <button type=\"button\" class=\"as-link\" data-sheet=\"returns\">right to return</button>, and I agree the\n            order is paid for now.</span>\n          </label>\n          <div class=\"co__pay\">\n            <button class=\"pill\" type=\"submit\">Pay with iDEAL${arrow}</button>\n            <p class=\"co__safe\">You pay at Mollie. We never see your bank details.</p>\n          </div>\n          <p class=\"pan__err\" role=\"status\"></p>\n        </form>`);\n      const form = $('#co', sheetBody);\n      const paintSum = () => {\n        const pickedUp = form.elements.pickup ? form.elements.pickup.checked : false;\n        const ship = shipFor(form.elements.country.value, subtotal, pickedUp);\n        const addr = $$('input[name=street],input[name=postcode],input[name=city]', form);\n        addr.forEach((el) => { el.closest('.cfield').style.display = pickedUp ? 'none' : ''; el.required = !pickedUp; });\n        /* with a code in hand the server has already done the sums, so its numbers win */\n        const cut = deal && deal.discount_cents ? deal.discount_cents : 0;\n        const freeShip = Boolean(deal && deal.free_shipping);\n        const shipCents = ship ? (freeShip ? 0 : ship.cents) : 0;\n        $('#sum', sheetBody).innerHTML =\n          `<div><span>Subtotal</span><b>${money(subtotal)}</b></div>` +\n          (deal ? `<div><span>Code ${esc(deal.code)}</span><b>${cut ? `&minus;${money(cut)}` : esc(deal.label || 'Free shipping')}</b></div>` : '') +\n          `<div><span>${ship ? esc(ship.label) : 'Shipping'}</span><b>${ship ? (shipCents ? money(shipCents) : 'Free') : 'Not available'}</b></div>` +\n          `<div class=\"is-total\"><span>Total</span><b>${ship ? money(Math.max(0, subtotal - cut + shipCents)) : '&mdash;'}</b></div>`;\n      };\n      /* a code can depend on the country (free shipping) and on the total, so it is asked again */\n      const askCode = async (code, quiet) => {\n        const said = $('#code-said', sheetBody);\n        const input = $('#code-in', sheetBody);\n        if (!code) { deal = null; said.textContent = ''; said.className = 'code__said'; paintSum(); return; }\n        try {\n          const res = await fetch('/api/shop/discount', {\n            method: 'POST',\n            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },\n            body: JSON.stringify({\n              code,\n              country: form.elements.country.value,\n              pickup: form.elements.pickup ? form.elements.pickup.checked : false,\n              items: lines().map((l) => ({ product_id: l.p.id, variant: l.v.key, qty: l.qty })),\n            }),\n          });\n          const d = await res.json().catch(() => ({}));\n          if (!res.ok) throw new Error(d.error || 'That code did not work.');\n          deal = d;\n          input.value = d.code;\n          said.textContent = d.free_shipping ? `${d.code} takes the shipping off.` : `${d.code} is on: ${d.label}.`;\n          said.className = 'code__said is-on';\n        } catch (err) {\n          deal = null;\n          if (!quiet) {\n            said.textContent = err.message;\n            said.className = 'code__said is-off';\n          }\n        }\n        paintSum();\n      };\n      askCodeNow = askCode;\n      form.addEventListener('change', () => { paintSum(); if (deal) askCode(deal.code, true); });\n      $('#code-in', sheetBody).addEventListener('keydown', (e) => {\n        if (e.key === 'Enter') { e.preventDefault(); askCode($('#code-in', sheetBody).value.trim()); }\n      });\n      if (deal) askCode(deal.code, true); else paintSum();\n\n      form.addEventListener('submit', async (e) => {\n        e.preventDefault();\n        const f = form.elements;\n        const out = $('.pan__err', form);\n        const tell = (m) => { out.textContent = m; };\n        if (!f.terms.checked) { tell('Please agree to the terms before paying.'); f.terms.focus(); return; }\n        const pickedUp = f.pickup ? f.pickup.checked : false;\n        if (!f.name.value.trim()) { tell('Tell us your name.'); f.name.focus(); return; }\n        if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(f.email.value.trim())) { tell('That email address does not look right.'); f.email.focus(); return; }\n        if (!pickedUp && (!f.street.value.trim() || !f.postcode.value.trim() || !f.city.value.trim())) { tell('Fill in your full address.'); f.street.focus(); return; }\n        const btn = $('button[type=submit]', form);\n        btn.disabled = true;\n        tell('One moment, we are opening your payment.');\n        try {\n          const res = await fetch('/api/shop/order', {\n            method: 'POST',\n            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },\n            body: JSON.stringify({\n              name: f.name.value, email: f.email.value, phone: f.phone.value,\n              street: f.street.value, postcode: f.postcode.value, city: f.city.value,\n              country: f.country.value, pickup: pickedUp, note: f.note.value,\n              discount: deal ? deal.code : '',\n              items: lines().map((l) => ({ product_id: l.p.id, variant: l.v.key, qty: l.qty })),\n            }),\n          });\n          const d = await res.json().catch(() => ({}));\n          if (!res.ok || !d.checkoutUrl) throw new Error(d.error || 'That did not go through. Try again in a moment.');\n          /* the order is saved, so the bag is done; the bank screen comes next */\n          try { sessionStorage.removeItem(BAGKEY); } catch { /* nothing to clear */ }\n          location.href = d.checkoutUrl;\n        } catch (err) {\n          tell(err.message || 'That did not go through. Try again in a moment.');\n          btn.disabled = false;\n        }\n      });\n    }\n\n    /* ------------------------------------------------------------- clicks */\n    document.addEventListener('click', (e) => {\n      /* a sold-out piece opens too: the photos and the story stay readable */\n      const open = e.target.closest('[data-piece]');\n      if (open) { piecePanel(open.dataset.piece); return; }\n      if (e.target.closest('#bagbtn')) bagPanel();\n    });\n\n    sheetBody.addEventListener('click', (e) => {\n      const el = e.target.closest('[data-act]');\n      if (!el) return;\n      const act = el.dataset.act;\n      if (act === 'size') {\n        pick.variant = el.dataset.key;\n        $$('[data-act=size]', sheetBody).forEach((b) => b.setAttribute('aria-pressed', String(b === el)));\n        $('.pan__err', sheetBody).textContent = '';\n        return;\n      }\n      if (act === 'add') {\n        const p = pieceOf(pick.id);\n        const v = sizeOf(p, pick.variant);\n        const err = $('.pan__err', sheetBody);\n        if (!v) { err.textContent = 'Pick a size first.'; return; }\n        const bag = readBag();\n        const line = bag.find((l) => String(l.id) === String(p.id) && l.variant === v.key);\n        const have = line ? Number(line.qty) || 1 : 0;\n        if (have >= v.stock) { err.textContent = have ? 'That is all we have of this size.' : 'This size is sold out.'; return; }\n        if (line) line.qty = have + 1; else bag.push({ id: p.id, variant: v.key, qty: 1 });\n        writeBag(bag);\n        bagPanel();\n        return;\n      }\n      if (act === 'bag') { bagPanel(); return; }\n      if (act === 'code' && askCodeNow) { askCodeNow($('#code-in', sheetBody).value.trim()); return; }\n      if (act === 'more' || act === 'less' || act === 'drop') {\n        const bag = readBag();\n        const i = bag.findIndex((l) => String(l.id) === String(el.dataset.id) && l.variant === el.dataset.key);\n        if (i < 0) return;\n        if (act === 'drop') bag.splice(i, 1);\n        else if (act === 'less') { bag[i].qty = (Number(bag[i].qty) || 1) - 1; if (bag[i].qty < 1) bag.splice(i, 1); }\n        else bag[i].qty = (Number(bag[i].qty) || 1) + 1;\n        writeBag(bag);\n        bagPanel();\n      }\n    });\n\n    paintBag();\n  }\n\n  /* the jump links only appear once the section they point at is on the page */\n  $$('.nav__jump').forEach((a) => { a.hidden = !document.getElementById(a.dataset.needs); });\n\n  /* ------------------------------------------------------------------\n     OLD ADDRESSES: the sections have Canvas' ids now (#n_member); an address with the old one still lands there\n     ------------------------------------------------------------------ */\n  const OLD = {\"top\":\"n_top\",\"about\":\"n_about\",\"member\":\"n_member\",\"contact\":\"n_contact\"};\n  const toOld = () => {\n    const id = OLD[location.hash.slice(1)];\n    const el = id && document.getElementById(id);\n    if (el) el.scrollIntoView();\n  };\n  toOld();\n  addEventListener('hashchange', toOld);\n})();\n"
+        }
+      ]
+    },
+    "structured": {
+      "type": "Organization",
+      "name": "Slocabaia",
+      "url": "https://slocabaia.com/",
+      "sameAs": [
+        "https://instagram.com/thehouseofslocabaia",
+        "https://tiktok.com/@thehouseofslocabaia"
+      ]
+    }
+  },
+  "publish": {
+    "adapter": "folder"
+  }
+}

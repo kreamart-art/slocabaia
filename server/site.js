@@ -88,7 +88,8 @@ function run(bin, args, { timeout = 60e3, onProgress } = {}) {
   });
 }
 
-export function createSite({ db, root, media, onNotice = () => {} }) {
+/** page: the page the server fills (the hand-written index.html, or the one Canvas published into site/) */
+export function createSite({ db, root, page = join(root, 'index.html'), media, onNotice = () => {} }) {
   const mediaDir = media.dir;
   const tmpDir = media.tmpDir;
 
@@ -406,7 +407,7 @@ ${li}
 
   let cache = { mtime: 0, raw: '' };
   async function renderIndex() {
-    const file = join(root, 'index.html');
+    const file = page;
     const st = await stat(file);
     if (st.mtimeMs !== cache.mtime) cache = { mtime: st.mtimeMs, raw: await readFile(file, 'utf8') };
     return cache.raw

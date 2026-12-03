@@ -12,7 +12,7 @@ import { spawn } from 'node:child_process';
 import http from 'node:http';
 import net from 'node:net';
 import { randomBytes } from 'node:crypto';
-import { mkdtempSync, rmSync, readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, rmSync, readdirSync, readFileSync, existsSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -108,7 +108,7 @@ async function waitFor(fn, { timeout = 10000, every = 50, what = 'condition' } =
   }
 }
 
-async function startServer({ trustProxy = false, dataDir, mollie } = {}) {
+async function startServer({ trustProxy = false, dataDir, mollie, siteDir } = {}) {
   const port = await freePort();
   const dir = dataDir || mkdtempSync(join(tmpdir(), 'sloca-test-'));
   const siteUrl = `http://localhost:${port}`;
@@ -128,6 +128,9 @@ async function startServer({ trustProxy = false, dataDir, mollie } = {}) {
     TRUST_PROXY: trustProxy ? '1' : '0',
     NODE_ENV: 'test',
   };
+  // the page Canvas publishes, from a folder of the test's own (without it: the repository's site/, which has no
+  // index.html until the first publish, so the hand-written page)
+  if (siteDir) env.SITE_DIR = siteDir;
   // the shop only takes orders with a payment provider behind it; tests point it at a stand-in
   if (mollie) {
     env.MOLLIE_API_KEY = 'test_throwaway';
@@ -453,6 +456,98 @@ describe('static files', () => {
 });
 
 /* ================================================================== page views */
+
+describe('the page from Canvas (site/)', () => {
+  let S;
+  let dir;
+  const PAGE = `<!doctype html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="styles.css">
+<meta name="generator" content="Canvas">
+</head>
+<body>
+<div class="cv-page"><main class="cv-main"><section id="n_top" class="hero"><div class="cv-code"><div class="hero__bed" aria-hidden="true">
+<!-- hero:start -->
+<img src="assets/hero-poster.jpg" alt="">
+<!-- hero:end -->
+</div></div></section><section id="n_gallery-slot" class="slot"><div class="cv-code"><!-- gallery:start -->
+<!-- gallery:end --></div></section><section id="n_shop-slot" class="slot"><div class="cv-code"><!-- shop:start -->
+<!-- shop:end --></div></section><section id="n_events-slot" class="slot"><div class="cv-code"><!-- events:start -->
+<!-- events:end --></div></section></main></div>
+<script src="code/site.js" defer></script>
+</body>
+</html>
+`;
+  before(async () => {
+    dir = mkdtempSync(join(tmpdir(), 'sloca-site-'));
+    mkdirSync(join(dir, 'code'));
+    mkdirSync(join(dir, 'assets'));
+    writeFileSync(join(dir, 'index.html'), PAGE);
+    writeFileSync(join(dir, 'styles.css'), '.hero{color:red}\n');
+    writeFileSync(join(dir, 'code', 'site.js'), "document.documentElement.classList.add('js');\n");
+    writeFileSync(join(dir, 'assets', 'logo.png'), readFileSync(join(ROOT, 'img', 'apple-touch-icon.png')));
+    writeFileSync(join(dir, '404.html'), '<!doctype html>\n<html lang="en">\n<head>\n<link rel="stylesheet" href="styles.css">\n</head>\n<body>\n<h1>This page does not exist</h1>\n</body>\n</html>\n');
+    writeFileSync(join(dir, 'canvas-build.txt'), 'abc123\n');
+    S = await startServer({ siteDir: dir });
+  });
+  after(async () => {
+    await S?.stop();
+    rmSync(dir, { recursive: true, force: true });
+  });
+
+  test('the server says the page comes from Canvas', () => {
+    assert.match(S.log, /page: from Canvas/);
+  });
+
+  test('GET / is the page Canvas published, with the hero and photos the dashboard picks written in', async () => {
+    const r = await S.req('GET', '/', { headers: BROWSER });
+    assert.equal(r.status, 200);
+    assert.match(r.text, /<meta name="generator" content="Canvas">/);
+    assert.match(r.text, /<!-- hero:start -->[\s\S]*id="herovid"[\s\S]*<!-- hero:end -->/);
+    assert.doesNotMatch(r.text, /assets\/hero-poster\.jpg/, 'the server writes the hero, not what Canvas left as a stand-in');
+    assert.match(r.text, /<!-- gallery:start -->[\s\S]*class="looks__item"[\s\S]*<!-- gallery:end -->/);
+    assert.match(r.text, /<!-- shop:start -->[\s\S]*<!-- shop:end -->/);
+    assert.match(r.text, /<!-- events:start -->[\s\S]*<!-- events:end -->/);
+  });
+
+  test('its stylesheet, scripts, media and build stamp are served, asked again every time', async () => {
+    const css = await S.req('GET', '/styles.css');
+    assert.equal(css.status, 200);
+    assert.match(css.headers['content-type'], /^text\/css/);
+    assert.equal(css.headers['cache-control'], 'no-cache');
+    assert.equal(css.text, '.hero{color:red}\n');
+    const again = await S.req('GET', '/styles.css', { headers: { 'if-modified-since': css.headers['last-modified'] } });
+    assert.equal(again.status, 304);
+    assert.equal(again.buf.length, 0);
+    const js = await S.req('GET', '/code/site.js');
+    assert.equal(js.status, 200);
+    assert.match(js.headers['content-type'], /javascript/);
+    const png = await S.req('GET', '/assets/logo.png');
+    assert.equal(png.status, 200);
+    assert.equal(png.headers['content-type'], 'image/png');
+    const stamp = await S.req('GET', '/canvas-build.txt');
+    assert.equal(stamp.text, 'abc123\n');
+    // the server's own pictures (its emails and the dashboard's original film) are still there
+    assert.equal((await S.req('GET', '/img/favicon.svg')).status, 200);
+  });
+
+  test('an address that is not there gets Canvas\' not-found page, its links from the root', async () => {
+    const r = await S.req('GET', '/no/such/page');
+    assert.equal(r.status, 404);
+    assert.match(r.text, /This page does not exist/);
+    assert.match(r.text, /<head>\n<base href="\/">/);
+    assert.equal((await S.req('GET', '/api/nope')).json?.error, 'Not found');
+  });
+
+  test('nothing outside site/ is reached through its folders', async () => {
+    for (const p of ['/code/..%2f..%2fserver%2findex.js', '/assets/..%2f..%2f.env', '/code/../server/index.js', '/assets/%2e%2e/%2e%2e/package.json', '/site/index.html']) {
+      const r = await S.req('GET', p);
+      assert.equal(r.status, 404, p);
+      assert.doesNotMatch(r.text, /createServer|"name": "slocabaia"/, p);
+    }
+  });
+});
 
 describe('page views', () => {
   let S;

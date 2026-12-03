@@ -1,8 +1,8 @@
 // Slocabaia server: the one-pager, the member list and the newsletter dashboard.
 // No dependencies: node:http, node:sqlite and node:crypto (Node 22.13 or newer).
 import { createServer } from 'node:http';
-import { stat } from 'node:fs/promises';
-import { createReadStream } from 'node:fs';
+import { readFile, stat } from 'node:fs/promises';
+import { createReadStream, existsSync } from 'node:fs';
 import { pipeline } from 'node:stream';
 import { join, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -38,6 +38,11 @@ const env = process.env;
 const argPort = process.argv.find((a) => a.startsWith('--port='));
 const PORT = Number(argPort ? argPort.slice(7) : env.PORT || 3000);
 const DATA_DIR = resolve(ROOT, env.DATA_DIR || 'data');
+// The page is made in Canvas (canvas/Slocabaia.canvas), which publishes it into site/: index.html, styles.css, code/
+// and assets/. Until site/ has an index.html the hand-written index.html stays the page. SITE_DIR=<folder> serves a
+// Canvas export from elsewhere, to look at one before it is published.
+const SITE_DIR = resolve(ROOT, env.SITE_DIR || 'site');
+const CANVAS = existsSync(join(SITE_DIR, 'index.html'));
 const SITE_URL = (env.SITE_URL || `http://localhost:${PORT}`).replace(/\/+$/, '');
 const ADMIN_EMAIL = String(env.ADMIN_EMAIL || 'slocabaia@gmail.com').trim().toLowerCase();
 // A hash in the environment wins; otherwise the owner chooses a password with a one-time
@@ -59,7 +64,7 @@ const mailer = createMailer({
 });
 
 const media = createMedia({ dataDir: DATA_DIR });
-const site = createSite({ db, root: ROOT, media, onNotice: (n) => notifyOwner(n) });
+const site = createSite({ db, root: ROOT, page: join(CANVAS ? SITE_DIR : ROOT, 'index.html'), media, onNotice: (n) => notifyOwner(n) });
 const payments = createPayments({ apiKey: env.MOLLIE_API_KEY || '', siteUrl: SITE_URL, apiBase: env.MOLLIE_API_BASE || '' });
 const shop = createShop({ db, media, payments, onOrderPaid: (order) => orderPaid(order) });
 const events = createEvents({ db, media });
@@ -143,6 +148,9 @@ const TYPES = {
 };
 // Only these folders (plus index.html) are ever served. server/, data/, .env and the rest are not.
 const PUBLIC_DIRS = ['img', 'admin'].map((d) => join(ROOT, d) + sep);
+// what Canvas publishes next to the page: its stylesheet, scripts, media, robots and sitemap, and the stamp of the
+// build it checks for after a deploy
+const CANVAS_FILES = /^\/(?:styles\.css|robots\.txt|sitemap\.xml|canvas-build\.txt|code\/[\w.-]+|assets\/[\w.-]+)$/;
 const ADMIN_DIR = join(ROOT, 'admin') + sep;
 const ADMIN_HEADERS = {
   'Cache-Control': 'no-store',
@@ -163,6 +171,15 @@ function redirect(res, location, status = 303) {
   res.end();
 }
 const notFound = (res) => page(res, 404, '<!doctype html><meta charset="utf-8"><title>Not found</title><p>Not found.</p>');
+/** an address that is not there: Canvas' not-found page once the page comes from Canvas (its links start at the root) */
+async function notFoundPage(res) {
+  if (!CANVAS) return notFound(res);
+  try {
+    return page(res, 404, (await readFile(join(SITE_DIR, '404.html'), 'utf8')).replace('<head>', '<head>\n<base href="/">'));
+  } catch {
+    return notFound(res);
+  }
+}
 
 function clampInt(v, min, max, dflt) {
   const n = Number.parseInt(v, 10);
@@ -211,6 +228,7 @@ function resolvePublic(pathname) {
   if (p.includes('\0')) return null;
   if (p === '/' || p === '/index.html') return join(ROOT, 'index.html');
   if (p === '/admin/' || p === '/admin/index.html') return join(ROOT, 'admin', 'index.html');
+  if (CANVAS && CANVAS_FILES.test(p)) return join(SITE_DIR, p.slice(1));
   const abs = resolve(ROOT, `.${p}`);
   return PUBLIC_DIRS.some((d) => abs.startsWith(d)) ? abs : null;
 }
@@ -224,14 +242,21 @@ async function serveFile(req, res, file, cache, extra) {
   }
   if (!st.isFile()) return notFound(res);
   const ext = extname(file).toLowerCase();
+  // what Canvas publishes keeps its name from one publish to the next, so the browser asks again every time
+  const fromCanvas = CANVAS && file.startsWith(SITE_DIR + sep);
   const headers = {
     'Content-Type': TYPES[ext] || 'application/octet-stream',
     'Accept-Ranges': 'bytes',
     'Last-Modified': st.mtime.toUTCString(),
-    'Cache-Control': cache || (ext === '.html' ? 'no-cache' : 'public, max-age=86400'),
+    'Cache-Control': cache || (ext === '.html' || fromCanvas ? 'no-cache' : 'public, max-age=86400'),
     ...extra,
   };
   if (file.startsWith(ADMIN_DIR)) Object.assign(headers, ADMIN_HEADERS);
+  const since = Date.parse(String(req.headers['if-modified-since'] || ''));
+  if (fromCanvas && !req.headers.range && Number.isFinite(since) && Math.floor(st.mtimeMs / 1000) * 1000 <= since) {
+    res.writeHead(304, headers);
+    return res.end();
+  }
 
   // Range support: Safari will not play a <video> from a server without it.
   const range = req.headers.range;
@@ -1029,7 +1054,7 @@ const server = createServer(async (req, res) => {
       return await serveFile(req, res, file, 'public, max-age=31536000, immutable', asFile);
     }
     const file = resolvePublic(path);
-    if (!file) return notFound(res);
+    if (!file) return await notFoundPage(res);
     return await serveFile(req, res, file);
   } catch (err) {
     const status = err instanceof HttpError ? err.status : 500;
@@ -1051,6 +1076,6 @@ for (const { id } of db.prepare("SELECT id FROM campaigns WHERE status = 'sendin
 
 server.listen(PORT, env.HOST || '0.0.0.0', () => {
   const warn = passwordHash() ? '' : '  |  no dashboard password yet: run npm run admin-link';
-  console.log(`Slocabaia on ${SITE_URL}  |  mail: ${mailer.mode === 'log' ? 'test mode (data/outbox)' : 'Resend'}${warn}`);
+  console.log(`Slocabaia on ${SITE_URL}  |  page: ${CANVAS ? `from Canvas (${SITE_DIR})` : 'index.html'}  |  mail: ${mailer.mode === 'log' ? 'test mode (data/outbox)' : 'Resend'}${warn}`);
 });
 for (const sig of ['SIGINT', 'SIGTERM']) process.on(sig, () => server.close(() => process.exit(0)));
