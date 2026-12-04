@@ -7,15 +7,31 @@ berichten, bestellingen en de nieuwsbrief blijven in het dashboard.
 
 ## Aanpassen en live zetten
 1. Open Canvas. Het project staat op het beginscherm onder **Recent**. Staat het er niet, klik dan
-   **Open...** (of Cmd+O) en kies de map `canvas/Slocabaia.canvas` in deze repo.
+   **Open...** (Cmd+O, op Windows Ctrl+O) en kies de map `canvas/Slocabaia.canvas` in deze repo.
 2. Pas teksten, knoppen, de documenten en de stijl aan.
-3. **Publish** en dan, onder *GitHub and Coolify*, **Publish Live**. Canvas schrijft de pagina in
-   `site/`, commit alleen `site/` en dit Canvas-project, pusht naar GitHub en laat Coolify deployen.
-   Pas als slocabaia.com de nieuwe versie toont, meldt Canvas *Live*.
+3. **Publish** en dan, onder *GitHub and Coolify*, **Publish Live**. Canvas zet de pagina in
+   `site/` en dit Canvas-project in `canvas/Slocabaia.canvas`, in een commit op `main`. Coolify
+   deployt elke push naar `main` vanzelf (zie hieronder). Pas als slocabaia.com de nieuwe versie
+   toont, meldt Canvas *Live*.
 
-De eerste keer vul je in het publiceervenster in: de repository (deze map), branch `main`, map voor
-de site `site`, het Coolify-adres, de app (Slocabaia) en je Coolify API-token. Het token bewaart
-Canvas versleuteld op deze Mac, nooit in de repo.
+Twee manieren om te publiceren, in het publiceervenster onder *Settings*:
+- **Git on this computer**: de repository is deze map op de Mac en git logt in zoals altijd.
+  Vink *Coolify deploys by itself on every push* aan; een Coolify-token is niet meer nodig.
+  Heeft iemand anders intussen gepubliceerd, dan weigert de push: eerst `git pull`.
+- **GitHub directly** (Windows, of een computer zonder deze repo): Canvas stuurt de site en het
+  project via GitHub's API, zonder git. Nodig: een fine-grained GitHub-sleutel die alleen
+  `kreamart-art/slocabaia` mag wijzigen (*Contents: read and write*). Canvas bewaart hem
+  versleuteld op die computer. Bij het openen haalt Canvas een nieuwere versie van GitHub binnen
+  als er lokaal niets veranderd is; heeft iemand anders intussen gepubliceerd en jij ook iets
+  veranderd, dan publiceert Canvas niet zomaar over het werk van de ander heen, maar laat je
+  kiezen (de versie van GitHub binnenhalen, met de jouwe bewaard onder History, of de jouwe
+  eroverheen zetten).
+
+### Automatisch deployen
+Op GitHub staat een webhook (alleen *push*) naar Coolify:
+`http://178.105.193.198:8000/webhooks/source/github/events/manual`. Het geheim staat in Coolify
+bij de app, onder *Webhooks*, *GitHub Webhook Secret*, en hetzelfde in de webhook op GitHub. Auto
+Deploy staat aan. Elke push naar `main` gaat dus live, ook een wijziging aan de server.
 
 ## Wat waar staat
 | Wat | Waar |
